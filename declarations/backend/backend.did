@@ -1,0 +1,242 @@
+type http_request_result = 
+ record {
+   body: blob;
+   headers: vec http_header;
+   status: nat;
+ };
+type http_header = 
+ record {
+   name: text;
+   value: text;
+ };
+type UserRole = 
+ variant {
+   admin;
+   guest;
+   user;
+ };
+type UserProfile = 
+ record {
+   activeProjects: nat;
+   hasReceivedLowBalanceNotification: bool;
+   hasReceivedWelcomeCredit: bool;
+   language: text;
+   lastBalanceUpdate: int;
+   name: text;
+   paymentHistory: vec PaymentTransaction;
+   timeBalance: nat;
+ };
+type TransformationOutput = 
+ record {
+   body: blob;
+   headers: vec http_header;
+   status: nat;
+ };
+type TransformationInput = 
+ record {
+   context: blob;
+   response: http_request_result;
+ };
+type TimeCreditEntry = 
+ record {
+   amount: nat;
+   date: int;
+   description: text;
+   isWelcomeCredit: bool;
+   userName: text;
+ };
+type Time = int;
+type TaskType = 
+ variant {
+   group;
+   milestone;
+   task;
+ };
+type Task = 
+ record {
+   bufferDays: nat;
+   dependencyType: opt DependencyType;
+   duration: int;
+   endDate: int;
+   id: text;
+   milestoneStatus: opt bool;
+   name: text;
+   parentId: opt text;
+   predecessorId: opt text;
+   progress: nat;
+   resources: vec text;
+   startDate: int;
+   taskType: TaskType;
+ };
+type RSVP = 
+ record {
+   attending: bool;
+   inviteCode: text;
+   name: text;
+   timestamp: Time;
+ };
+type ProjectStats = 
+ record {
+   completedMilestoneCount: nat;
+   completedTaskCount: nat;
+   groupCount: nat;
+   milestoneCount: nat;
+   taskCount: nat;
+   totalEntries: nat;
+ };
+type ProjectInvite = 
+ record {
+   code: text;
+   created: Time;
+   projectId: text;
+   used: bool;
+ };
+type Project = 
+ record {
+   budget: int;
+   collaborators: vec principal;
+   currency: Currency;
+   description: text;
+   endDate: int;
+   id: text;
+   name: text;
+   orderDate: int;
+   owner: principal;
+   paidIcpAmount: float64;
+   paymentDate: opt int;
+   paymentStatus: bool;
+   paymentTransactionId: opt text;
+   startDate: int;
+   tasks: vec Task;
+ };
+type PaymentTransaction = 
+ record {
+   icpAmount: float64;
+   ledgerTransactionHash: text;
+   payer: principal;
+   paymentDate: int;
+   projectDurationDays: nat;
+   projectId: text;
+   transactionId: text;
+   transactionStatus: text;
+ };
+type PaymentConfig = 
+ record {
+   icpPerDay: float64;
+   recipientWallet: text;
+   validationParams: text;
+ };
+type InviteCode = 
+ record {
+   code: text;
+   created: Time;
+   used: bool;
+ };
+type FileReference = 
+ record {
+   hash: text;
+   path: text;
+ };
+type DependencyType = 
+ variant {
+   finishToFinish;
+   finishToStart;
+   startToStart;
+ };
+type DashboardKPI = 
+ record {
+   completedMilestones: nat;
+   completedTasks: nat;
+   openMilestones: nat;
+   openTasks: nat;
+   projectProgress: nat;
+   totalEntries: nat;
+   totalGroups: nat;
+   totalMilestones: nat;
+   totalTasks: nat;
+ };
+type Currency = 
+ variant {
+   chf;
+   eur;
+   gbp;
+   usd;
+ };
+type AppVersion = 
+ record {
+   releaseDate: int;
+   version: text;
+ };
+service : {
+  acceptProjectInvite: (code: text) -> (text);
+  addCollaborator: (projectId: text, collaborator: principal) -> ();
+  addTask: (projectId: text, task: Task) -> ();
+  assignCallerUserRole: (user: principal, role: UserRole) -> ();
+  canCreateProject: () -> (bool) query;
+  createProject: (name: text, description: text, orderDate: int, budget: 
+   int, currency: Currency, startDate: int, endDate: int) -> (text);
+  deleteProject: (projectId: text) -> ();
+  deleteTask: (projectId: text, taskId: text) -> ();
+  dropFileReference: (path: text) -> ();
+  generateInviteCode: () -> (text);
+  generateProjectInvite: (projectId: text) -> (text);
+  getActiveProjects: () -> (nat) query;
+  getAllPaymentTransactions: () -> (vec PaymentTransaction) query;
+  getAllProjects: () -> (vec Project) query;
+  getAllRSVPs: () -> (vec RSVP) query;
+  getAppVersion: () -> (opt AppVersion) query;
+  getCallerUserProfile: () -> (opt UserProfile) query;
+  getCallerUserRole: () -> (UserRole) query;
+  getDailyCost: () -> (float64) query;
+  getExactTimeCreditEndDate: () -> (int) query;
+  getFileReference: (path: text) -> (FileReference) query;
+  getIcpToUsdRate: () -> (text);
+  getInviteCodes: () -> (vec InviteCode) query;
+  getPaidProjects: () -> (vec Project) query;
+  getPaymentConfig: () -> (PaymentConfig) query;
+  getPaymentTransaction: (transactionId: text) ->
+   (opt PaymentTransaction) query;
+  getProject: (projectId: text) -> (opt Project) query;
+  getProjectCollaborators: (projectId: text) -> (vec principal) query;
+  getProjectCollaboratorsWithNames: (projectId: text) ->
+   (vec record {
+          principal;
+          text;
+        }) query;
+  getProjectDashboardKPI: (projectId: text) -> (DashboardKPI) query;
+  getProjectGroups: (projectId: text) -> (vec Task) query;
+  getProjectInvites: () -> (vec ProjectInvite) query;
+  getProjectStats: (projectId: text) -> (ProjectStats) query;
+  getTimeBalance: () -> (nat) query;
+  getTimeCreditEndDate: () -> (int) query;
+  getTimeCreditEndDateForDays: (days: nat) -> (int) query;
+  getTimeCreditHistory: () -> (vec TimeCreditEntry) query;
+  getTotalCostForDays: (days: nat) -> (float64) query;
+  getUserPaymentHistory: () -> (vec PaymentTransaction) query;
+  getUserProfile: (user: principal) -> (opt UserProfile) query;
+  getUserProjects: () -> (vec Project) query;
+  initializeAccessControl: () -> ();
+  isCallerAdmin: () -> (bool) query;
+  listFileReferences: () -> (vec FileReference) query;
+  markLowBalanceNotificationAsShown: () -> ();
+  markWelcomeCreditNotificationAsShown: () -> ();
+  recordPaymentTransaction: (transactionId: text, projectId: text, icpAmount:
+   float64, projectDurationDays: nat, paymentDate: int, transactionStatus:
+   text, ledgerTransactionHash: text) -> ();
+  registerFileReference: (path: text, hash: text) -> ();
+  removeCollaborator: (projectId: text, collaborator: principal) -> ();
+  saveCallerUserProfile: (profile: UserProfile) -> ();
+  shouldShowLowBalanceNotification: () -> (bool) query;
+  shouldShowWelcomeCreditNotification: () -> (bool) query;
+  submitRSVP: (name: text, attending: bool, inviteCode: text) -> ();
+  transform: (input: TransformationInput) -> (TransformationOutput) query;
+  updateAppVersion: (version: text, releaseDate: int) -> ();
+  updatePaymentConfig: (icpPerDay: float64, recipientWallet: text,
+   validationParams: text) -> ();
+  updateProject: (projectId: text, name: text, description: text, orderDate:
+   int, budget: int, currency: Currency, startDate: int, endDate: int) -> ();
+  updateProjectPaymentStatus: (projectId: text, paidIcpAmount: float64,
+   paymentTransactionId: text, paymentDate: int) -> ();
+  updateTask: (projectId: text, taskId: text, updatedTask: Task) -> ();
+  updateTimeBalance: (newBalance: nat) -> ();
+}

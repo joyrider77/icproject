@@ -1,0 +1,811 @@
+# icProject
+
+## Überblick
+Ein webbasiertes Projektplanungstool mit Gantt-Diagramm-Visualisierung und editierbarer Tabellenschnittstelle, das es Projektmanagern ermöglicht, Aufgaben, Aufgabengruppen und Meilensteine zu verwalten. Das System unterstützt Kollaboration zwischen mehreren Benutzern pro Projekt mit rollenbasierten Zugriffsrechten und integriertem ICP-Zeitguthaben-System für flexible Nutzung.
+
+## Mehrsprachigkeit
+- Vollständige mehrsprachige Unterstützung für die gesamte Anwendung
+- Unterstützte Sprachen: Deutsch, Englisch, Französisch
+- **Deutsch als Standardsprache**
+- **Sichtbare Sprachauswahl-Dropdown auf der Startseite (LoginScreen)**: Ein gut sichtbares Dropdown-Menü zur Sprachauswahl wird prominent auf der Startseite vor der Anmeldung angezeigt, standardmäßig auf Deutsch eingestellt
+- **Vollständige dynamische Sprachumschaltung**: Alle Texte der gesamten App werden sofort dynamisch in der gewählten Sprache angezeigt, sobald eine neue Sprache aus dem Dropdown ausgewählt wird
+- **Vollständige Eliminierung aller Übersetzungsplatzhalter in allen Sprachen**: Systematische Identifikation und Ersetzung aller verbleibenden Übersetzungsschlüssel und Platzhalter in der gesamten Anwendung durch vollständige, natürliche Übersetzungen in allen drei unterstützten Sprachen
+- **Garantierte Platzhalter-freie Benutzeroberfläche in allen Sprachen**: Sicherstellung, dass dem Benutzer niemals technische Platzhalter wie "login.button", "common.projectCreated", "table.title", "homepage.newFeatures.title", "homepage.newFeatures.subtitle", "gantt.title", "gantt.description", "gantt.weeks", "homepage.coreFeatures.title", "homepage.coreFeatures.subtitle", "homepage.coreFeatures.performance.title", "homepage.coreFeatures.performance.description", "admin.paymentConfigDescription", "admin.recipientWalletDescription" oder ähnliche in irgendeiner Sprache angezeigt werden
+- **Vollständige Übersetzung aller UI-Komponenten in allen Sprachen**: Alle Benutzeroberflächen-Elemente, Benachrichtigungen, Modals, Tabellen, Dashboards, Projekt-Formulare, Projekt-Details, Systemmeldungen, Admin-Bereiche, Zahlungs- und Zeitguthabenfunktionen zeigen ausschließlich vollständig übersetzte Texte in der gewählten Sprache an
+- **Vollständige Übersetzungsabdeckung für alle Anwendungsbereiche**: Alle Bereiche der Anwendung einschließlich Systemmeldungen, UI-Elemente, Benachrichtigungen, Modale, Masken, Tabellen, Gantt-Ansicht, Dashboard, Admin-Bereich, Zahlungs- und Zeitguthabenfunktionen werden vollständig übersetzt
+- **Vollständige Admin-Bereich-Übersetzungen**: Alle Admin-Beschreibungstexte, Konfigurationsfelder, Hilfetexte und UI-Elemente im Admin-Bereich werden vollständig in alle unterstützten Sprachen übersetzt, einschließlich aller Zahlungskonfiguration- und Wallet-Beschreibungen
+- **Vollständige Prüfung und Aktualisierung der Übersetzungsdateien**: Systematische Überprüfung und Ergänzung aller Übersetzungsdateien und deren Einbindung im Code, damit bei jeder Code-Generierung alle Texte in allen Sprachen korrekt erscheinen
+- **Lückenlose Übersetzungsvalidierung**: Jeder Übersetzungsschlüssel wird durch vollständige, natürliche Übersetzungen in Deutsch, Englisch und Französisch ersetzt
+- **Vollständige Übersetzung aller Registrierungs-, Willkommens- und Niedrigstand-Benachrichtigungen**: Alle Texte und Systemmeldungen im Zusammenhang mit Benutzerregistrierung, Willkommensnachrichten und Niedrigstand-Warnungen werden vollständig und dauerhaft in alle unterstützten Sprachen übersetzt
+- **Garantierte platzhalterfreie Registrierungs- und Benachrichtigungsflows**: Sicherstellung, dass in den Registrierungs-, Willkommens- und Niedrigstand-Benachrichtigungsabläufen niemals technische Platzhalter oder unvollständige Übersetzungen angezeigt werden
+- **Vollständige Überprüfung der Registrierungs-, Willkommens- und Niedrigstand-Übersetzungen**: Systematische Überprüfung und Ergänzung aller Übersetzungen für Registrierung, Begrüßung und Niedrigstand-Benachrichtigungen in den Sprachdateien und UI-Komponenten
+- **Build-Zeit-Übersetzungsvalidierung**: Implementierung eines automatischen Validierungsschritts im Build-Prozess, der alle UI-Komponenten, Modals, Benachrichtigungen, Systemmeldungen und Masken auf unübersetzte Platzhalter überprüft
+- **Automatische Platzhalter-Erkennung und -Ersetzung**: Systematische Erkennung und Ersetzung aller verbleibenden Übersetzungsschlüssel durch vollständige, kontextuell korrekte Übersetzungen
+- **Vollständige Übersetzungsvalidierung für kritische Bereiche**: Spezielle Validierung für Registrierung, Willkommensnachrichten, Niedrigstand-Warnungen, Projekterstellung/-bearbeitung und Dashboard-Bereiche
+- **Post-Implementation-Übersetzungsverifikation**: Nach der Implementierung wird durch Sprachumschaltung und Überprüfung aller Bildschirme sichergestellt, dass keine Platzhalter sichtbar sind und alle Texte kontextuell korrekt sind
+- **Umfassende Übersetzungsaudit und -korrektur**: Vollständige Überprüfung aller Frontend-Übersetzungsdateien und UI-Komponenten auf unübersetzte Platzhalter in Französisch, Deutsch und Englisch
+- **Identifikation und Behebung fehlender Übersetzungsschlüssel**: Systematische Identifikation jedes Übersetzungsschlüssels, der in einer der unterstützten Sprachen fehlt oder nicht ausgefüllt ist
+- **Spezielle Fokussierung auf kritische Bereiche**: Besondere Aufmerksamkeit für Registrierung, Willkommensnachrichten, Niedrigstand-Warnungen, Projekterstellung/-bearbeitung und alle Dashboard-/Projektdetail-Bildschirme
+- **Vollständige Übersetzungsabdeckung-Garantie**: Sicherstellung, dass jeder Platzhalter in der App vollständig übersetzt und in allen drei Sprachen ausgefüllt ist
+- **Übersetzungsaudit-Bericht**: Bereitstellung eines detaillierten Berichts über alle fehlenden Übersetzungen und deren Behebung
+- **Strukturierte Frontend-Codebase-Refaktorierung für nachhaltige Übersetzungen**: Vollständige Refaktorierung der Frontend-Codebase zur Sicherstellung, dass alle Übersetzungsschlüssel (Platzhalter) vollständig und nachhaltig in alle unterstützten Sprachen übersetzt werden, insbesondere für alle UI-Komponenten, Systemmeldungen und dynamischen Inhalte wie "gantt.weeks"
+- **Professionelle Übersetzungsarchitektur**: Implementierung einer robusten, wartbaren Übersetzungsarchitektur, die sicherstellt, dass alle zukünftigen Änderungen automatisch vollständig übersetzt werden
+- **Automatische Platzhalter-Wartung**: Optimierung aller Komponenten, damit neue oder geänderte Platzhalter automatisch in allen unterstützten Sprachen gepflegt werden
+- Persistente Speicherung der Spracheinstellung pro Benutzer
+- Spracheinstellung bleibt über alle Sitzungen hinweg bestehen
+- **Konsistente Übersetzung aller UI-Komponenten**: Jede Komponente der Anwendung reagiert sofort auf Sprachänderungen und zeigt alle Texte in der gewählten Sprache an
+- **Vollständige Mehrsprachigkeit für Zeitguthaben-System**: Alle UI-Elemente, Benachrichtigungen und Berechnungen im Zusammenhang mit Zeitguthaben, Abzügen und Enddatum werden vollständig in alle unterstützten Sprachen übersetzt
+
+## App-Logo
+- Das App-Logo "/assets/Planungstool.png.jpg" wird prominent im Kopfbereich der Anwendung angezeigt
+- Platzierung links neben dem App-Namen "icProject" für optimale Sichtbarkeit
+- Logo wird in allen Ansichten angezeigt: LoginScreen, Dashboard, ProjectView und allen anderen Bereichen der Anwendung
+- Harmonische Integration in das bestehende Design mit angemessener Größe und Positionierung
+- Responsive Darstellung des Logos auf verschiedenen Bildschirmgrößen
+- Kein Kalender-Symbol oder andere Symbole werden neben dem App-Titel angezeigt - ausschließlich das bereitgestellte Logo
+
+## Professionelles Startseiten-Hintergrundbild
+- **Strukturiertes Hintergrundbild in hellen Tönen**: Implementierung eines professionellen, strukturierten Hintergrundbildes in hellen Tönen, das ausschließlich auf der Startseite verwendet wird
+- **Visuell ansprechend und modern**: Das Hintergrundbild ist visuell ansprechend, modern gestaltet und fügt sich harmonisch in das helle Design der Anwendung ein
+- **Optimierte Textlesbarkeit**: Das Hintergrundbild beeinträchtigt nicht die Lesbarkeit der Texte auf der Startseite und sorgt für ausreichenden Kontrast
+- **Exklusive Startseiten-Verwendung**: Das Hintergrundbild wird nur auf der Startseite (LoginScreen) angezeigt und nicht in anderen Bereichen der Anwendung
+- **Responsive Design**: Das Hintergrundbild passt sich verschiedenen Bildschirmgrößen an und behält dabei seine professionelle Erscheinung
+- **Harmonische Integration**: Das Hintergrundbild integriert sich nahtlos in das bestehende helle Design und die Feature-Präsentation der Startseite
+
+## App-Versionsinformationen
+- **Anzeige der aktuellen App-Version und des Auslieferungsdatums**: Angemeldete Benutzer können die aktuelle App-Version (z.B. "Version 87") und das Auslieferungsdatum (Datum des letzten Deployments) im UI einsehen
+- **Automatische Versionsinformationen aus dem Build-Prozess**: Die Versionsnummer und das Auslieferungsdatum werden automatisch aus dem Build-Prozess übernommen und im Backend gespeichert
+- **UI-Integration**: Die Versionsinformationen werden im Footer der Anwendung oder im Benutzerprofil-Bereich angezeigt
+- **Mehrsprachige Darstellung**: Die Labels für Versionsinformationen (z.B. "Version", "Auslieferungsdatum") werden entsprechend der gewählten Sprache übersetzt
+- **Automatische Aktualisierung**: Bei jedem Deployment werden die Versionsinformationen automatisch aktualisiert
+
+## Footer-Erweiterungen
+- **Optimierte dynamische Jahresanzeige**: Der Footer zeigt immer das tatsächliche aktuelle Jahr dynamisch an, das zuverlässig aus dem aktuellen Datum berechnet wird
+- **Erweiterte Entwickler-Credits**: Der Footer-Text wird erweitert um "mit caffeine.ai durch j_marques" nach "mit caffeine.ai", sodass die vollständige Zeile lautet: "mit caffeine.ai durch j_marques"
+- **Vollständige Internationalisierung des Footers**: Alle Footer-Inhalte einschließlich der erweiterten Entwickler-Credits werden vollständig in alle unterstützten Sprachen übersetzt und reagieren dynamisch auf Sprachänderungen
+- **Konsistente Footer-Anzeige**: Der Footer wird in allen Ansichten der Anwendung angezeigt und bleibt vollständig mehrsprachig
+- **Zuverlässige Jahresberechnung**: Die Jahresanzeige verwendet eine robuste Implementierung, die das aktuelle Jahr direkt aus dem JavaScript Date-Objekt ermittelt und bei jedem Rendering neu berechnet
+
+## Erweiterte Startseite mit Feature-Präsentation
+- **Moderne, ansprechende Startseite** mit prominenter Darstellung der wichtigsten App-Features vor der Anmeldung
+- **Feature-Highlights-Sektion** mit klarer Kommunikation der Hauptvorteile:
+  - **Zusammenarbeit (Collaboration)**: Hervorhebung der kollaborativen Projektarbeit mit mehreren Teammitgliedern, Einladungslinks und gemeinsamer Bearbeitung
+  - **Mehrsprachigkeit**: Betonung der vollständigen Unterstützung für 3 Sprachen (Deutsch, Englisch, Französisch)
+  - **Blockchain-Sicherheit (ICP)**: Kommunikation der Sicherheitsvorteile durch die Internet Computer Blockchain-Technologie
+  - **Internet Identity Anmeldung**: Hervorhebung der sicheren, passwortlosen Authentifizierung über Internet Identity
+  - **ICP-Zeitguthaben-System**: Hervorhebung des flexiblen ICP-Zeitguthaben-Systems für Nutzung
+- **Vollständige Übersetzung aller Feature-Texte in allen Sprachen**: Alle Texte in den Feature-Kacheln und Beschreibungsbereichen werden vollständig übersetzt und angezeigt - keine Übersetzungsschlüssel oder Platzhalter werden dem Benutzer in irgendeiner Sprache angezeigt
+- **Garantierte platzhalterfreie Startseiten-Darstellung in allen Sprachen**: Sicherstellung, dass auf der Startseite niemals technische Platzhalter wie "homepage.coreFeatures.title", "homepage.coreFeatures.subtitle", "homepage.coreFeatures.performance.title", "homepage.coreFeatures.performance.description", "homepage.newFeatures.title", "homepage.newFeatures.subtitle" oder ähnliche in irgendeiner der drei unterstützten Sprachen angezeigt werden
+- **Ansprechende visuelle Gestaltung** der Feature-Präsentation mit klaren Icons, Beschreibungen und Benefits
+- **Call-to-Action-Bereich** mit prominentem Anmelde-Button und Sprachauswahl
+- **Professionelle Darstellung** der App-Funktionalitäten für potenzielle Nutzer
+- Integration des App-Logos und konsistente Markenführung
+- Responsive Design für verschiedene Bildschirmgrößen
+
+## Authentifizierung und Backend-Verbindung
+- Benutzeranmeldung über Internet Identity
+- **Internet Identity als Standard-Wallet**: Internet Identity fungiert als Standard-Wallet für alle Zahlungsfunktionen in der Anwendung
+- **Robuste Backend-Actor-Initialisierung**: Das Frontend stellt sicher, dass der Backend-Actor korrekt initialisiert wird und nach erfolgreichem Login vollständig verfügbar ist
+- **Zuverlässige Authentifizierung und Backend-Verbindung**: Nach erfolgreichem Internet Identity Login wird die Verbindung zum Backend zuverlässig aufgebaut und alle Projektfunktionen sind sofort verfügbar
+- **Fehlerbehandlung für Backend-Verbindung**: Das System behandelt Backend-Verbindungsfehler graceful und zeigt aussagekräftige Fehlermeldungen an, falls die Verbindung nicht hergestellt werden kann
+- **Actor-Verfügbarkeitsprüfung**: Vor kritischen Backend-Operationen (wie Projekt erstellen) wird die Verfügbarkeit des Backend-Actors überprüft
+- Jeder Benutzer kann seine eigenen Projekte und Projekte, zu denen er als Mitarbeiter oder Beobachter hinzugefügt wurde, einsehen
+- **Sichtbarer "Anmelden"-Button im Header**: Ein gut sichtbarer "Anmelden"-Button wird im Header der Anwendung angezeigt, wenn der Benutzer nicht authentifiziert ist
+- **Internet Identity Login-Flow**: Der "Anmelden"-Button löst den Internet Identity Authentifizierungsprozess aus
+- **Konsistentes Design**: Der "Anmelden"-Button ist im gleichen Stil wie andere Buttons der Anwendung gestaltet
+
+## ICP-Zeitguthaben-System für Nutzung
+- **Internet Identity als Standard-Wallet**: Benutzer müssen sich über Internet Identity anmelden, um auf Zahlungsfunktionen zugreifen zu können
+- **Feste tägliche Zeitguthaben-Nutzung**: Benutzer laden Zeitguthaben in Form von ICP auf und verbrauchen dieses Guthaben mit einer festen täglichen Rate, unabhängig von der Anzahl ihrer Projekte
+- **Feste Kostenstruktur**: 
+  - **Admin-konfigurierbare feste Tageskosten**: Der ICP-Betrag pro Tag wird vom Administrator konfiguriert und ist unabhängig von der Anzahl der Projekte
+  - **Keine Projektanzahl-Multiplikation**: Die täglichen Kosten bleiben konstant, egal wie viele Projekte ein Benutzer hat
+  - **24-Stunden-Definition**: 1 Tag wird als exakt 24 Stunden ab dem Zahlungszeitpunkt definiert
+- **Feste tägliche Zeitguthaben-Abzugslogik**:
+  - **Fester täglicher Abzug**: Das System zieht täglich einen festen Betrag vom Zeitguthaben ab, unabhängig von der Anzahl der Projekte
+  - **Exakte 24-Stunden-Zyklen**: Der Abzug erfolgt exakt alle 24 Stunden ab dem letzten Aufladezeitpunkt
+  - **Projektanzahl-unabhängige Berechnung**: Die Abzugsrate bleibt konstant, egal ob der Benutzer 1 oder 10 Projekte hat
+- **Startguthaben für neue Benutzer**: 
+  - **Automatisches Startguthaben**: Jeder neue Benutzer erhält automatisch 1 Tag Zeitguthaben bei der ersten Anmeldung/Registrierung
+  - **Vollständig übersetzte Willkommens-Benachrichtigung**: Eine vollständig in alle unterstützten Sprachen übersetzte Benachrichtigung informiert neue Benutzer über ihr kostenloses Startguthaben von 1 Tag - keine Platzhalter werden angezeigt
+  - **Einmalige Gewährung**: Das Startguthaben wird nur einmal pro Benutzer bei der ersten Registrierung gewährt
+  - **Garantierte Sichtbarkeit in der Aufladungshistorie**: Das Startguthaben von 1 Tag wird immer als separater, klar markierter Eintrag in der Aufladungshistorie angezeigt mit dem Vermerk "Startguthaben" oder "Willkommensbonus" und dem korrekten Datum/Uhrzeit der Gewährung
+- **Niedrigstand-Warnsystem**:
+  - **Automatische Warnung bei niedrigem Guthaben**: Das System zeigt automatisch eine Benachrichtigung an, wenn das Zeitguthaben auf 7 Tage oder weniger fällt
+  - **Vollständig übersetzte Niedrigstand-Warnbenachrichtigung**: Die Warnung wird vollständig in der gewählten Sprache des Benutzers angezeigt - keine Platzhalter oder unvollständige Übersetzungen werden gezeigt
+  - **Prominente Anzeige**: Die Warnung wird an gut sichtbarer Stelle in der Benutzeroberfläche angezeigt
+  - **Direkter Auflade-Zugang**: Die Warnung enthält einen direkten Link zum Zeitguthaben-Auflade-Dialog
+- **Zeitguthaben-Aufladung**: 
+  - **Auflade-Dialog/Modal**: Benutzerfreundliche Maske zum Aufladen von Zeitguthaben
+  - **Flexible Eingabe**: Benutzer kann die gewünschte Anzahl Tage eingeben
+  - **Feste Berechnung**: Automatische Berechnung und Anzeige des zu zahlenden ICP-Betrags basierend auf der eingegebenen Anzahl Tage multipliziert mit dem festen Tagessatz
+  - **Anzeige der festen Abzugsrate**: Klare Darstellung der täglichen Kosten als fester Betrag
+  - **USD-Wertanzeige**: Zusätzliche Anzeige des USD-Werts des berechneten ICP-Betrags vor der Zahlung
+  - **ICP Ledger Integration**: Sichere Zahlungsabwicklung über das ICP Ledger
+  - **Guthaben-Aktualisierung**: Automatische Aktualisierung des Zeitguthabens nach erfolgreicher Zahlung
+- **Präzise Zeitguthaben-Anzeige mit exaktem Enddatum und End-Uhrzeit**:
+  - **Sichtbares Guthaben**: Das aktuelle Zeitguthaben (in Tagen) ist für den Benutzer jederzeit sichtbar
+  - **Exakte Enddatum- und End-Uhrzeit-Berechnung**: Das Backend berechnet das exakte Enddatum und die End-Uhrzeit des aktuellen Zeitguthabens basierend auf dem festen täglichen Abzug
+  - **Präzise Zeitpunkt-basierte Berechnung**: Die Berechnung erfolgt ab dem exakten Zeitpunkt der letzten Aufladung
+  - **Exakte 24-Stunden-Zyklen**: Jeder Tag entspricht genau 24 Stunden ab dem Zahlungszeitpunkt
+  - **Präzise Anzeige mit Zeitstempel**: Das exakt berechnete Enddatum und die End-Uhrzeit werden in Klammern neben dem Zeitguthaben angezeigt
+  - **Dashboard-Integration**: Anzeige des Zeitguthabens im Projekt-Dashboard mit fester Abzugsrate und exakt berechnetem Enddatum/End-Uhrzeit
+  - **Profilbereich-Integration**: Anzeige des Zeitguthabens im Benutzerprofil mit exakt berechnetem Enddatum/End-Uhrzeit
+  - **Echtzeit-Updates**: Das angezeigte Guthaben und exakt berechnete Enddatum werden nach jeder Aufladung oder Nutzung automatisch aktualisiert
+- **Zahlungsworkflow**:
+  - Benutzer öffnet Zeitguthaben-Auflade-Dialog
+  - Eingabe der gewünschten Anzahl Tage
+  - Automatische Berechnung des ICP-Betrags (Tage × admin-konfigurierter fester ICP-Betrag)
+  - Anzeige des berechneten ICP-Betrags und der festen Abzugsrate vor der Zahlung
+  - **Dynamische USD-Wertanzeige**: Zusätzliche Anzeige des USD-Werts des ICP-Betrags basierend auf aktuellen Wechselkursen
+  - Bestätigungsdialog mit Zahlungsdetails (ICP-Betrag, USD-Wert und feste Abzugsrate)
+  - Initiierung der Zahlung über ICP Ledger
+  - Zahlungsbestätigung und -validierung
+  - Aktualisierung des Zeitguthabens nach erfolgreicher Zahlung
+- **Sichere Zahlungsverarbeitung**: 
+  - Validierung der Zahlungstransaktionen über das ICP Ledger
+  - Schutz vor doppelten Zahlungen
+  - Transaktions-Logging für Nachverfolgbarkeit
+- **Benutzerfreundlicher Zahlungsprozess**:
+  - Klare Anzeige aller Zahlungsdetails und der festen Kostenstruktur vor der Bestätigung
+  - Einfache und intuitive Benutzeroberfläche
+  - Vollständige Übersetzung aller Zeitguthaben-UI-Elemente
+  - Aussagekräftige Fehlermeldungen bei Zahlungsproblemen
+- **Guthaben-Status-Tracking**: Verfolgung des Zeitguthaben-Status für jeden Benutzer mit fester Abzugsrate
+- **Mehrsprachige Zeitguthaben-UI**: Alle Auflade-Formulare, Bestätigungsdialoge und Fehlermeldungen werden vollständig in die gewählte Sprache übersetzt
+
+## Benutzerprofil-Verwaltung
+- Benutzer können optional einen Profilnamen (Display-Name) in ihrem Profil hinterlegen
+- Der Profilname wird zusätzlich zur Internet Identity gespeichert und kann jederzeit bearbeitet werden
+- Falls kein Profilname hinterlegt ist, wird weiterhin die Internet Identity als Anzeigename verwendet
+- Spracheinstellung wird im Benutzerprofil gespeichert und kann jederzeit geändert werden
+- **App-Versionsinformationen im Benutzerprofil**: Anzeige der aktuellen App-Version und des Auslieferungsdatums im Benutzerprofil-Bereich
+- **Präzise Zeitguthaben-Anzeige im Profil**: Anzeige des aktuellen Zeitguthabens (in Tagen) im Benutzerprofil mit fester Abzugsrate und exakt berechnetem Enddatum/End-Uhrzeit
+- **Erweiterte Zahlungshistorie mit Benutzernamen und garantierter Startguthaben-Sichtbarkeit**: Anzeige der Zahlungshistorie für alle Zeitguthaben-Aufladungen des Benutzers mit folgenden Eigenschaften:
+  - **Benutzername-Anzeige**: Bei jeder Transaktion wird der Name des Benutzers angezeigt, der die Einzahlung vorgenommen hat (aus dem Benutzerprofil, falls verfügbar)
+  - **Garantierte Startguthaben-Sichtbarkeit**: Das Startguthaben von 1 Tag wird immer als separater, klar markierter Eintrag angezeigt mit dem Vermerk "Startguthaben" oder "Willkommensbonus"
+  - **Korrekte Datum/Uhrzeit-Anzeige**: Jeder Eintrag zeigt das korrekte Datum und die Uhrzeit der Transaktion oder Gewährung an
+  - **Vollständige Transaktionsdetails**: Anzeige aller relevanten Informationen zu jeder Aufladung
+
+## Hauptfunktionen
+
+### Projektmanagement
+- Erstellen, Bearbeiten und Löschen von Projekten
+- Jedes Projekt hat einen Eigentümer (Projektbesitzer) und kann mehrere Mitarbeiter und Beobachter haben
+- Erweiterte Projektinformationen:
+  - Name/Titel des Projekts
+  - Beschreibung (Textfeld)
+  - Auftragsdatum
+  - Budget-Betrag (numerischer Wert)
+  - Währung (wählbar aus Dropdown: EUR, USD, CHF, GBP)
+  - Projekt-Startdatum
+  - Projekt-Enddatum
+- Bearbeiten-Funktion für alle Projektfelder in bestehenden Projekten
+- Validierung der Datumseingaben (Enddatum muss nach Startdatum liegen)
+
+### Projekt-Dashboard
+- **Visuelles KPI-Dashboard für jedes Projekt**: Ein dediziertes Dashboard mit klarer, visueller Übersicht über wichtige Projekt-KPIs, Fortschritt und offene Aufgaben
+- **Zentrale Metriken-Anzeige**:
+  - Gesamtanzahl Aufgaben im Projekt
+  - Anzahl abgeschlossener Aufgaben (100% Fortschritt)
+  - Anzahl offener Aufgaben (weniger als 100% Fortschritt)
+  - Gesamtanzahl Meilensteine im Projekt
+  - Anzahl erledigter Meilensteine (Status "erledigt")
+  - Anzahl offener Meilensteine (Status "pendent")
+  - Gesamtprojektfortschritt in Prozent (basierend auf allen Aufgaben und Meilensteinen)
+  - Anzahl Aufgabengruppen im Projekt
+  - **Exakte Zeitguthaben-Gültigkeit**: Anzeige des exakt berechneten Zeitstempels (Datum und Uhrzeit), bis zu dem das Zeitguthaben des Benutzers gültig ist
+- **Visuelle Darstellung mit Diagrammen und Zusammenfassungskarten**:
+  - Fortschrittsbalken oder Kreisdiagramme für Projektfortschritt
+  - Zusammenfassungskarten für schnelle KPI-Übersicht
+  - Farbkodierte Statusanzeigen für bessere Verständlichkeit
+  - Übersichtliche Darstellung der wichtigsten Kennzahlen
+  - **Prominente exakte Zeitguthaben-Gültigkeitsanzeige**: Hervorgehobene Anzeige des exakt berechneten Enddatums und der End-Uhrzeit des Zeitguthabens
+- **Integration in die Projektansicht**: Das Dashboard ist direkt von jeder Projektansicht aus zugänglich und nahtlos in die bestehende Navigation integriert
+- **Vollständige mehrsprachige Unterstützung**: Alle Dashboard-Texte, Labels, KPI-Beschreibungen und Diagramm-Titel werden vollständig in die gewählte Sprache übersetzt
+- **Rollenbasierter Zugriff**: Alle Benutzerrollen (Projektbesitzer, Mitarbeiter, Beobachter) können das Dashboard einsehen
+- **Echtzeit-Aktualisierung**: Das Dashboard zeigt immer die aktuellen Projektdaten und aktualisiert sich automatisch bei Änderungen
+
+### Rollenbasierte Projekt-Kollaboration
+- **Drei Benutzerrollen pro Projekt**:
+  - **Projektbesitzer**: Vollzugriff auf alle Funktionen, kann Mitarbeiter und Beobachter verwalten
+  - **Projektmitarbeiter**: Kann Aufgaben, Gruppen und Meilensteine erstellen, bearbeiten und löschen
+  - **Beobachter**: Ausschließlich Leserechte - kann Tabellen- und Gantt-Ansicht einsehen, aber keine Änderungen vornehmen
+- **Projektmitarbeiter-Verwaltung**: Projektbesitzer können andere Benutzer als Mitarbeiter oder Beobachter zu ihren Projekten hinzufügen
+- **Einladung per Internet Identity**: Mitarbeiter und Beobachter werden über ihre Internet Identity-Adresse zum Projekt eingeladen
+- **Zugriffskontrolle**: Nur der Projektbesitzer, zugewiesene Mitarbeiter und Beobachter können das Projekt einsehen
+- **Erweiterte Mitarbeiter-Management-UI**: Benutzeroberfläche für Projektbesitzer zur Verwaltung von Mitarbeitern und Beobachtern:
+  - Mitarbeiter und Beobachter per Internet Identity hinzufügen
+  - **Erweiterte Mitarbeiter-Anzeige**: Liste aller aktuellen Projektmitarbeiter und Beobachter mit Anzeige des Profilnamens (falls vorhanden) zusätzlich zur Internet Identity und der jeweiligen Rolle
+  - Mitarbeiter und Beobachter aus dem Projekt entfernen
+- **Kollaborative Bearbeitung**: Projektbesitzer und Mitarbeiter können Aufgaben, Gruppen und Meilensteine erstellen, bearbeiten und löschen
+- **Beobachter-Einschränkungen**: Beobachter haben ausschließlich Leserechte in allen Projektansichten
+- **Projektübersicht für alle Rollen**: Benutzer sehen sowohl ihre eigenen Projekte als auch Projekte, zu denen sie als Mitarbeiter oder Beobachter hinzugefügt wurden
+
+### Rollenbasierte Einladungslinks für Projekte
+- **Generierung rollenspezifischer Einladungslinks**: Projektbesitzer können für jedes Projekt zwei Arten von Einladungslinks erstellen:
+  - **"Projektmitarbeiter"-Links**: Eingeladene Nutzer erhalten Bearbeitungsrechte
+  - **"Beobachter"-Links**: Eingeladene Nutzer erhalten ausschließlich Leserechte
+- **Vollständige Backend-Integration mit eindeutiger Projekt-Zuordnung und Rollenzuweisung**: 
+  - Beim Klick auf die Schaltflächen wird ein echter, eindeutiger Link vom Backend generiert
+  - Jeder Einladungslink wird mit eindeutiger Projekt-ID und zugewiesener Rolle im Backend gespeichert
+  - Speicherung von Link-Code, Erstellungsdatum, Status und Rolle für jeden Link
+  - Zuverlässige Zuordnung des Links zum korrekten Projekt mit korrekter Rollenzuweisung
+- **Erweiterte Link-Verwaltung**: Projektbesitzer können im Projektbereich beide Arten von Einladungslinks verwalten:
+  - Neue Mitarbeiter-Einladungslinks erstellen mit sofortiger Anzeige des generierten Links
+  - Neue Beobachter-Einladungslinks erstellen mit sofortiger Anzeige des generierten Links
+  - Bestehende Einladungslinks beider Typen anzeigen mit Rollenanzeige
+  - Status der Links einsehen (verwendet/nicht verwendet)
+  - Einladungslinks deaktivieren oder löschen
+  - **Kopieren-Funktion**: Generierte Links können direkt aus der UI kopiert werden
+  - **Rollenanzeige**: Bei der Erstellung und in der Übersicht wird die Rolle klar angezeigt
+  - **Vollständig übersetzte Erfolgsmeldungen**: Alle Benachrichtigungen zur erfolgreichen Erstellung von Einladungslinks werden automatisch in die gewählte Sprache übersetzt und angezeigt
+- **Automatischer Projektbeitritt mit korrekter Projekt- und Rollenzuordnung**: 
+  - Eingeladene Nutzer können über den Einladungslink dem Projekt mit der entsprechenden Rolle beitreten
+  - Klick auf den Einladungslink führt zur Anwendung
+  - Backend findet das zugehörige Projekt anhand der eindeutigen Projekt-ID im Link
+  - Nach Anmeldung wird der Nutzer automatisch mit der korrekten Rolle zum Projekt hinzugefügt
+  - Keine manuelle Eingabe der Internet Identity durch den Projektbesitzer erforderlich
+- **Link-Status-Tracking**: Das System verfolgt den Status jedes Einladungslinks
+- **Einmalige Verwendung**: Jeder Einladungslink kann nur einmal verwendet werden
+- **Funktionsfähige Links mit zuverlässiger Projekt- und Rollenzuordnung**: Die generierten Einladungslinks sind vollständig funktionsfähig
+
+### Projektstatistiken
+- Automatische Berechnung und Anzeige von Projektstatistiken:
+  - Anzahl Aufgaben im Projekt
+  - Anzahl Aufgabengruppen im Projekt
+  - Anzahl Meilensteine im Projekt
+  - Anzahl abgeschlossener Aufgaben (100% Fortschritt)
+  - Anzahl erledigter Meilensteine (Status "erledigt")
+  - Gesamtanzahl aller Einträge (Aufgaben + Gruppen + Meilensteine)
+  - **Exakte Zeitguthaben-Gültigkeit**: Anzeige des exakt berechneten Zeitstempels, bis zu dem das Zeitguthaben des Benutzers gültig ist
+- Diese Statistiken werden in der Projektansicht als Teil der Projektinformationen angezeigt
+
+### Aufgabenverwaltung
+- Drei Arten von Einträgen:
+  - Einzelne Aufgaben
+  - Aufgabengruppen (Vorgangsgruppen) - Container für mehrere Aufgaben
+  - Meilensteine
+- Jeder Eintrag hat folgende Eigenschaften:
+  - Name/Titel
+  - Typ (Aufgabe, Gruppe, Meilenstein)
+  - Dauer in Tagen
+  - Startdatum
+  - Enddatum
+  - Ressourcenzuweisung (Personen/Teams)
+  - Fortschritt (0-100% für Aufgaben, Status für Meilensteine)
+  - Übergeordnete Gruppe (parentId) - optional für Aufgaben und Meilensteine
+  - Abhängigkeiten zu anderen Aufgaben (predecessorId, Abhängigkeitstyp und Puffer in Tagen)
+- Aufgaben und Meilensteine können einer Aufgabengruppe zugeordnet werden
+- Hierarchische Struktur: Projekt → Aufgabengruppen → Einzelaufgaben/Meilensteine
+- **Rollenbasierte Bearbeitungsrechte**: Nur Projektbesitzer und Mitarbeiter können Aufgaben, Gruppen und Meilensteine erstellen, bearbeiten oder löschen
+
+### Aufgabenabhängigkeiten mit Puffer
+- Aufgaben können Abhängigkeiten zu anderen Aufgaben haben
+- Drei Arten von Abhängigkeiten:
+  - Ende-Start (Finish-to-Start): Eine Aufgabe kann erst beginnen, wenn die Vorgängeraufgabe beendet ist
+  - Start-Start (Start-to-Start): Beide Aufgaben beginnen gleichzeitig
+  - Ende-Ende (Finish-to-Finish): Beide Aufgaben enden gleichzeitig
+- **Puffer-Funktionalität**: Jede Abhängigkeitsbeziehung kann einen Puffer in Tagen haben
+- **Abhängigkeitsvisualisierung**: Abhängigkeiten werden im Gantt-Diagramm als farbige Tags/Labels dargestellt
+- Beim Erstellen oder Bearbeiten von Aufgaben kann eine Vorgängeraufgabe, der Abhängigkeitstyp und der Puffer in Tagen ausgewählt werden
+- **Automatische Datums-Neuberechnung**: Bei Änderung von Abhängigkeiten oder Pufferwerten werden die Start- und Enddaten der betroffenen Aufgaben automatisch neu berechnet
+
+### Kritischer Pfad
+- Automatische Berechnung des kritischen Pfads basierend auf Aufgabenabhängigkeiten, -dauern und Pufferwerten
+- Der kritische Pfad zeigt die Kette von Aufgaben, die das Projektende direkt beeinflussen
+- Aufgaben auf dem kritischen Pfad werden im Gantt-Diagramm visuell hervorgehoben
+- Puffer werden bei der Berechnung des kritischen Pfads berücksichtigt
+
+### Meilenstein-Status
+- Meilensteine haben keinen Fortschritt in Prozent, sondern einen binären Status:
+  - "pendent" (offen/ausstehend)
+  - "erledigt" (abgeschlossen)
+- Status wird als boolescher Wert im Backend gespeichert (false = pendent, true = erledigt)
+- Statusänderung erfolgt über Checkbox oder Toggle-Button in allen Ansichten
+- Meilensteine werden niemals mit Prozentwerten angezeigt oder bearbeitet
+
+### Automatische Datums- und Dauerberechnung für Aufgaben
+- **Enddatum-Berechnung**: Wenn Startdatum und Dauer eingegeben sind, wird das Enddatum automatisch berechnet
+- **Manuelle Enddatum-Eingabe**: Wenn keine Dauer bekannt ist, muss das Enddatum manuell eingegeben werden
+- **Dauer-Berechnung**: Wenn Start- und Enddatum vorhanden sind, wird die Dauer automatisch berechnet
+- **Abhängigkeits-basierte Berechnung**: Bei Aufgaben mit Abhängigkeiten werden Start- und Enddaten automatisch basierend auf der Vorgängeraufgabe, dem Abhängigkeitstyp und dem Puffer berechnet
+
+### Gruppenzuordnung
+- Aufgaben und Meilensteine können optional einer übergeordneten Gruppe zugeordnet werden
+- Beim Erstellen oder Bearbeiten von Aufgaben/Meilensteinen kann aus einer Dropdown-Liste aller verfügbaren Gruppen im Projekt gewählt werden
+- Keine Zuordnung bedeutet, dass die Aufgabe/der Meilenstein keiner Gruppe angehört
+- Aufgabengruppen selbst können keine übergeordnete Gruppe haben
+
+### Automatische Gruppenberechnung
+- **Startdatum**: Automatisch berechnet als das früheste Startdatum aller direkten Unteraufgaben und Meilensteine der Gruppe
+- **Enddatum**: Automatisch berechnet als das späteste Enddatum aller direkten Unteraufgaben und Meilensteine der Gruppe
+- **Dauer**: Automatisch berechnet als Anzahl der Tage zwischen frühestem Startdatum und spätestem Enddatum
+- Start-/Enddatum und Dauer von Aufgabengruppen sind nicht manuell editierbar
+- Bei Änderung von Start-/Enddaten der Unteraufgaben oder Meilensteine werden die Gruppendaten automatisch neu berechnet
+- **Automatische Aktualisierung bei Gruppenänderungen**: Wenn Aufgaben oder Meilensteine zu einer Gruppe hinzugefügt, aus einer Gruppe entfernt, bearbeitet oder gelöscht werden, werden Start- und Enddatum sowie die Dauer der betroffenen Gruppe(n) automatisch neu berechnet und aktualisiert
+- Die Dauer wird immer als ganze Zahl in Tagen mit dem Format "X Tage" angezeigt
+
+### Fortschrittsberechnung
+- Einzelne Aufgaben: Fortschritt ist manuell editierbar (0-100%) für Projektbesitzer und Mitarbeiter
+- Meilensteine: Haben keinen Fortschritt, sondern nur Status (pendent/erledigt) - niemals Prozentwerte
+- Aufgabengruppen: Fortschritt wird automatisch berechnet basierend auf:
+  - Durchschnitt des Fortschritts aller direkten Unteraufgaben (0-100%)
+  - Meilensteine werden als 0% (pendent) oder 100% (erledigt) in die Berechnung einbezogen
+- Gruppenprogress ist nicht manuell editierbar und wird dynamisch aktualisiert
+- Bei Änderung des Fortschritts einer Aufgabe oder des Status eines Meilensteins wird der Fortschritt der zugeordneten Gruppe automatisch neu berechnet
+
+### Rollenbasierte Editierbare Tabellenschnittstelle
+- Excel-ähnliche Tabellenansicht für alle Projekteinträge
+- **Vollständige Übersetzung aller Tabellenelemente**: Alle Spaltenüberschriften, Zellenwerte, Dropdown-Optionen, Buttons, Tooltips und Statusanzeigen werden dynamisch in die gewählte Sprache übersetzt
+- **Rollenbasierte Bearbeitungsrechte**:
+  - **Projektbesitzer und Mitarbeiter**: Direkte Bearbeitung von Zellen für alle Eigenschaften
+  - **Beobachter**: Ausschließlich Leserechte - keine Bearbeitungsmöglichkeiten
+- Start-/Enddatum und Dauer:
+  - Editierbar für einzelne Aufgaben und Meilensteine mit automatischer Berechnung
+  - Nicht editierbar für Aufgabengruppen (zeigt automatisch berechnete Werte)
+- Gruppenzuordnung als Dropdown-Spalte für Aufgaben und Meilensteine
+- **Erweiterte Abhängigkeits-Spalten** für Aufgaben:
+  - Dropdown zur Auswahl von Vorgängeraufgaben
+  - Dropdown zur Auswahl des Abhängigkeitstyps
+  - Numerisches Eingabefeld für Puffer in Tagen
+- Fortschritt-/Status-Zellen:
+  - Editierbar für einzelne Aufgaben (Fortschritt 0-100%)
+  - Status-Toggle für Meilensteine ("pendent" oder "erledigt") - niemals Prozentwerte
+  - Nicht editierbar für Aufgabengruppen (zeigt berechneten Wert)
+- Hinzufügen neuer Zeilen für neue Aufgaben, Gruppen oder Meilensteine
+- Löschen von Zeilen durch Auswahl und Löschfunktion
+- Sofortige Speicherung und Synchronisation aller Änderungen mit dem Backend
+- Automatische Aktualisierung der Gantt-Ansicht bei Tabellenänderungen
+- Automatische Aktualisierung des Gruppenfortschritts und der Gruppendaten bei Aufgaben-/Meilensteinänderungen
+- **Automatische Neuberechnung** von Start- und Enddaten bei Änderung von Abhängigkeiten oder Pufferwerten
+- Sortierung der Einträge nach Startdatum, dann nach Typ
+- Anzeige eines Häkchens oder "Abgeschlossen"-Indikators für Aufgaben mit 100% Fortschritt
+- Anzeige von Status-Text ("pendent" oder "erledigt") für Meilensteine - niemals Prozentwerte
+- Konsistente Farbdarstellung für verschiedene Einträge im hellen Design
+
+### Gantt-Diagramm-Ansicht
+- Visuelle Darstellung der Projektzeitleiste mit vertikaler Trennlinie zwischen Aufgabenliste und Diagrammbereich
+- **Vollständige Übersetzung aller Gantt-Elemente**: Zeitskala, Spaltenüberschriften, Tooltips, Legende, Statusanzeigen, Buttons und alle visuellen Elemente werden dynamisch in die gewählte Sprache übersetzt
+- **Vertikale Trennlinie**: Eine verstellbare vertikale Trennlinie zwischen der Aufgabenliste und dem Diagrammbereich
+- **Perfekte Zeilenausrichtung**: Die Zeilen der linken Aufgabentabelle und die entsprechenden Zeilen im rechten Diagrammbereich sind exakt auf gleicher Höhe ausgerichtet
+- **Optimiertes Scrollverhalten**: 
+  - Horizontales Scrollen ist ausschließlich im unteren Bereich des Diagramms verfügbar
+  - Die Kopfzeile/Zeitskala scrollt nicht separat, sondern bleibt fixiert
+  - Die Zeitachse ist mit dem Diagrammbereich gekoppelt und scrollt synchron mit
+- **Automatische Zentrierung beim ersten Laden**: Beim ersten Öffnen wird die horizontale Scroll-Position automatisch so eingestellt, dass die Heute-Linie im sichtbaren Bereich zentriert ist
+- **Wochenend-Hervorhebung**: Wochenenden werden im Gantt-Diagramm farblich anders dargestellt als Wochentage
+- **Hierarchische Sortierung**: Aufgabengruppen werden als übergeordnete Einträge angezeigt, alle zugehörigen Aufgaben und Meilensteine werden direkt unter ihrer jeweiligen Gruppe gruppiert und sortiert
+- Innerhalb jeder Gruppe werden die Unteraufgaben und Meilensteine nach Startdatum sortiert
+- Einträge ohne Gruppenzuordnung werden nach der allgemeinen Startdatum-Sortierung angezeigt
+- Zeitbalken für Aufgaben und Gruppen (mit automatisch berechneten Daten für Gruppen)
+- **Optimierte Darstellung von Gruppenbalken**: Zeige am Anfang und Ende des Gruppenbalkens jeweils einen klar sichtbaren Pfeil
+- Meilenstein-Markierungen mit Status-Text ("pendent" oder "erledigt") - niemals Prozentwerte
+- **Präzise Zeitskala-Berechnung**: Die Zeitskala wird exakt berechnet, sodass die Position der Balken millimetergenau mit den Zeitabschnitten übereinstimmt
+- **Optimierte Heute-Linie**: Vertikale Linie, die das aktuelle Datum im Gantt-Diagramm markiert
+- **Abhängigkeitsvisualisierung als farbige Tags**: Abhängigkeiten werden als farbige Tags/Labels direkt an den jeweiligen Aufgaben und Meilensteinen angezeigt
+- **Kritischer Pfad**: Visuelle Hervorhebung der Aufgaben auf dem kritischen Pfad unter Berücksichtigung der Pufferwerte
+- **Zeitskala-Anpassung**: Benutzer können zwischen verschiedenen Zeitskalen wechseln mit präziser Neuberechnung der Balkenpositionen
+- **Stufenlose Zoom-Funktion**: Flexibles Hinein- und Herauszoomen im Gantt-Diagramm per Schieberegler oder Mausrad
+- **PDF-Export mit automatischer Skalierung**: 
+  - Export-Button zum Exportieren des Gantt-Diagramms als PDF
+  - **Automatische Anpassung für einseitige Darstellung**: Das System passt automatisch die Zeitskala-Granularität und komprimiert den vertikalen Raum
+  - Dynamische Reduzierung der Zeitskala-Granularität je nach Projektdauer und Anzahl der Aufgaben
+  - Intelligente Komprimierung der vertikalen Abstände zwischen Aufgaben und Gruppen
+  - Die PDF-Ansicht stellt das Gantt-Diagramm exakt so dar wie auf dem Bildschirm, aber mit optimierter Skalierung
+  - Vollständige Übernahme aller visuellen Elemente: Farben, Balken, Zeitskala, Legende, farbige Abhängigkeits-Tags, Wochenend-Hervorhebung
+  - Optimierte Layout-Formatierung für übersichtliche Darstellung auf Papier
+  - Automatische Skalierung und Anpassung für verschiedene Papierformate
+  - Beibehaltung der hierarchischen Struktur und Zeilenausrichtung im Export
+  - Einbindung der erweiterten Projektinformationen in den PDF-Export
+- Anzeige des berechneten Fortschritts für Aufgabengruppen
+- Anzeige eines Häkchens oder "Abgeschlossen"-Indikators für Aufgaben mit 100% Fortschritt
+- Automatische Synchronisation mit Tabellenänderungen
+- Automatische Aktualisierung bei Fortschritts- und Statusänderungen
+- Konsistente Farbdarstellung für verschiedene Einträge im hellen Design
+
+### Rollenbasierte Task-Modal und Bearbeitungsformulare
+- Formulare zum Erstellen und Bearbeiten von Aufgaben, Gruppen und Meilensteinen
+- Dropdown-Auswahl für Gruppenzuordnung bei Aufgaben und Meilensteinen
+- **Erweiterte Abhängigkeits-Eingabefelder** bei Aufgaben:
+  - Dropdown-Auswahl für Vorgängeraufgabe
+  - Dropdown-Auswahl für Abhängigkeitstyp
+  - Numerisches Eingabefeld für Puffer in Tagen mit Validierung
+- Liste aller verfügbaren Gruppen im aktuellen Projekt
+- Option "Keine Gruppe" für Aufgaben/Meilensteine ohne Zuordnung
+- Deaktivierte Datums- und Dauerfelder für Aufgabengruppen (zeigen berechnete Werte)
+- Automatische Berechnung von Enddatum bei Eingabe von Startdatum und Dauer
+- **Automatische Neuberechnung** bei Änderung von Abhängigkeiten oder Pufferwerten
+- Für Meilensteine: Status-Toggle oder Checkbox ("pendent"/"erledigt") - niemals Fortschrittsfeld mit Prozentwerten
+- **Beobachter-Einschränkungen**: Beobachter haben keinen Zugriff auf diese Formulare
+
+### Rollenbasierte Projekt-Modal und Bearbeitungsformulare
+- Formulare zum Erstellen und Bearbeiten von Projekten
+- Eingabefelder für alle Projektinformationen:
+  - Name/Titel (Textfeld)
+  - Beschreibung (mehrzeiliges Textfeld)
+  - Auftragsdatum (Datumsfeld)
+  - Budget-Betrag (numerisches Eingabefeld)
+  - Währung (Dropdown mit EUR, USD, CHF, GBP)
+  - Projekt-Startdatum (Datumsfeld)
+  - Projekt-Enddatum (Datumsfeld)
+- Validierung der Eingaben (Enddatum nach Startdatum, positive Budget-Werte)
+- Bearbeiten-Button für bestehende Projekte in der Projektübersicht
+- **Erweiterte rollenbasierte Mitarbeiter-Verwaltung-Sektion** im Projekt-Bearbeitungsformular:
+  - Eingabefeld für Internet Identity-Adresse zum Hinzufügen neuer Mitarbeiter oder Beobachter
+  - Dropdown zur Auswahl der Rolle beim Hinzufügen
+  - **Erweiterte Mitarbeiter-Liste**: Liste aller aktuellen Projektmitarbeiter und Beobachter mit Anzeige des Profilnamens und der jeweiligen Rolle
+  - Entfernen-Button für jeden Mitarbeiter und Beobachter
+  - Anzeige des Projektbesitzers mit Profilname - nicht entfernbar
+- **Vollständig integrierte rollenbasierte Einladungslink-Verwaltung-Sektion** im Projekt-Bearbeitungsformular:
+  - Button zum Erstellen neuer Mitarbeiter-Einladungslinks mit vollständiger Backend-Integration
+  - Button zum Erstellen neuer Beobachter-Einladungslinks mit vollständiger Backend-Integration
+  - **Sofortige Anzeige der generierten Links**: Nach dem Klick wird der echte, eindeutige Link vom Backend generiert und sofort in der UI angezeigt
+  - Liste aller bestehenden Einladungslinks beider Typen mit Status und Rollenanzeige
+  - Anzeige des Erstellungsdatums und Verwendungsdatums für jeden Link
+  - **Kopieren-Funktion**: Jeder generierte Einladungslink kann direkt aus der UI kopiert werden
+  - **Rollenanzeige**: Bei der Erstellung und in der Übersicht wird die Rolle klar angezeigt
+  - Option zum Deaktivieren oder Löschen von Einladungslinks beider Typen
+  - **Vollständig übersetzte Erfolgsmeldungen für Einladungslinks**: Alle Benachrichtigungen zur erfolgreichen Erstellung von Einladungslinks werden automatisch in die gewählte Sprache übersetzt und angezeigt
+- Speichern und Abbrechen-Funktionen
+
+### Helles Design
+- Die gesamte Anwendung verwendet ausschließlich ein helles, farbiges Design
+- **Keine Theme-Umschaltung verfügbar**: Es gibt keine Schaltfläche oder Option zum Wechseln zwischen hellem und dunklem Modus
+- Helle Hintergrundfarben und kontrastreiche, farbige Elemente für optimale Lesbarkeit
+- Konsistente Farbdarstellung in allen UI-Komponenten
+
+### Automatische Datenaktualisierung
+- Nach jeder Speicheroperation laden alle relevanten Frontend-Ansichten automatisch die neuesten Daten vom Backend
+- Benutzer sehen immer den aktuellen Zustand ohne manuelles Aktualisieren der Seite
+- Automatische Neuladen betrifft:
+  - Projektübersicht nach Projekt-Operationen
+  - Tabellenansicht nach Aufgaben-/Gruppen-/Meilenstein-Operationen
+  - Gantt-Diagramm nach allen Datenänderungen
+  - **Projekt-Dashboard nach allen Datenänderungen**
+  - Dropdown-Listen für Gruppenzuordnungen nach Gruppen-Operationen
+  - **Automatische Neuberechnung** aller abhängigen Aufgaben bei Änderung von Abhängigkeiten oder Pufferwerten
+  - **Zeitguthaben-Updates nach erfolgreichen Aufladungen**
+
+## Backend-Datenspeicherung
+Das Backend muss folgende Daten persistent speichern:
+- **Benutzerprofile** (verknüpft mit Internet Identity):
+  - Internet Identity (Principal)
+  - Optionaler Profilname/Display-Name
+  - Spracheinstellung (Deutsch, Englisch, Französisch)
+  - **Zeitguthaben in Tagen**: Aktuelles Zeitguthaben des Benutzers
+  - **Präziser letzter Aufladezeitpunkt**: Exakter Zeitstempel (Datum und Uhrzeit) der letzten Zeitguthaben-Aufladung für exakte Berechnung
+  - **Erweiterte Zeitguthaben-Aufladungshistorie mit Benutzernamen und garantierter Startguthaben-Sichtbarkeit**: Liste aller ICP-Zahlungen für Zeitguthaben-Aufladungen mit folgenden Eigenschaften:
+    - **Benutzername des Zahlers**: Name des Benutzers, der die Einzahlung vorgenommen hat (aus dem Benutzerprofil)
+    - **Garantierte Startguthaben-Speicherung**: Das automatische Startguthaben von 1 Tag wird immer als separater Eintrag gespeichert mit dem Vermerk "Startguthaben" oder "Willkommensbonus"
+    - **Korrekte Datum/Uhrzeit-Speicherung**: Jeder Eintrag speichert das korrekte Datum und die Uhrzeit der Transaktion oder Gewährung
+    - **Vollständige Transaktionsdetails**: Speicherung aller relevanten Informationen zu jeder Aufladung
+  - **Startguthaben-Status**: Boolean-Flag, ob der Benutzer bereits das einmalige Startguthaben von 1 Tag erhalten hat
+- **App-Versionsinformationen**:
+  - Aktuelle Versionsnummer (automatisch aus Build-Prozess)
+  - Auslieferungsdatum (Datum des letzten Deployments)
+- **ICP-Zeitguthaben-System-Konfiguration**:
+  - **Admin-konfigurierbarer fester ICP-Preis pro Tag**: Konfigurierbarer ICP-Betrag pro Tag (unabhängig von der Anzahl der Projekte)
+  - Zahlungsempfänger-Wallet-Adresse
+  - Zahlungsvalidierungs-Parameter
+  - **Startguthaben-Konfiguration**: Konfiguration des automatischen Startguthabens (1 Tag)
+- **ICP-zu-USD-Wechselkurs-Daten**:
+  - Aktuelle ICP-zu-USD-Wechselkurse für die Zeitguthaben-Kaufmaske
+  - Automatische Aktualisierung der Wechselkurse über externe APIs oder Datenquellen
+  - Caching der Wechselkurse für bessere Performance
+- **Vollständige Übersetzungsdatenbank für alle Anwendungsbereiche**:
+  - **Zentrale Speicherung aller Übersetzungen**: Vollständige Übersetzungsdatenbank für alle UI-Komponenten, Systemmeldungen, Benachrichtigungen, Modale, Masken, Tabellen, Gantt-Ansicht, Dashboard, Admin-Bereich, Zahlungs- und Zeitguthabenfunktionen
+  - **Mapping von Übersetzungsschlüsseln zu vollständigen Übersetzungen**: Systematische Zuordnung aller Übersetzungsschlüssel zu natürlichen Übersetzungen in Deutsch, Englisch und Französisch
+  - **Build-Zeit-Validierung aller UI-Texte**: Automatische Überprüfung auf vollständige Übersetzungen während des Build-Prozesses
+  - **Platzhalter-Erkennungs- und Ersetzungssystem**: Automatische Erkennung und Ersetzung von unübersetzten Platzhaltern durch vollständige Übersetzungen
+  - **Vollständige Homepage-Feature-Übersetzungsdatenbank**: Spezielle Speicherung aller Homepage-Feature-Texte und Core-Features-Beschreibungen
+  - **Projekt-Übersetzungsdatenbank**: Separate Speicherung aller Projekt-bezogenen UI-Übersetzungen
+  - **Zeitguthaben-Übersetzungsdatenbank**: Spezielle Speicherung aller Zeitguthaben-bezogenen Übersetzungen
+  - **Vollständige Registrierungs-, Willkommens- und Niedrigstand-Übersetzungsdatenbank**: Spezielle Speicherung aller Übersetzungen für Registrierung, Begrüßung und Niedrigstand-Benachrichtigungen in allen unterstützten Sprachen
+  - **Build-Zeit-Übersetzungsvalidierungs-Datenbank**: Speicherung aller Validierungsregeln und -ergebnisse für die automatische Platzhalter-Erkennung im Build-Prozess
+  - **Umfassende Übersetzungsaudit-Datenbank**: Vollständige Datenbank zur Speicherung und Verwaltung aller identifizierten fehlenden Übersetzungsschlüssel und deren Korrekturen
+  - **Strukturierte Übersetzungsschlüssel-Datenbank für nachhaltige Mehrsprachigkeit**: Erweiterte Datenbank zur systematischen Verwaltung aller Übersetzungsschlüssel mit besonderem Fokus auf dynamische Inhalte wie "gantt.weeks" und andere zeitbezogene UI-Elemente
+  - **Vollständige Admin-Bereich-Übersetzungsdatenbank**: Spezielle Speicherung aller Admin-Beschreibungstexte, Konfigurationsfelder und Hilfetexte in allen unterstützten Sprachen, einschließlich "admin.paymentConfigDescription" und "admin.recipientWalletDescription"
+- Benutzerprojekte (verknüpft mit Internet Identity) mit erweiterten Feldern:
+  - Name/Titel
+  - Beschreibung
+  - Auftragsdatum
+  - Budget-Betrag
+  - Währung
+  - Projekt-Startdatum
+  - Projekt-Enddatum
+  - **Projektbesitzer (Internet Identity)**
+  - **Liste der Projektmitarbeiter (Internet Identity-Adressen)**
+  - **Liste der Beobachter (Internet Identity-Adressen)**
+- **ICP-Zeitguthaben-Transaktionen**:
+  - Eindeutige Transaktions-ID
+  - Internet Identity des Zahlers
+  - **Benutzername des Zahlers**: Name des Benutzers, der die Einzahlung vorgenommen hat
+  - ICP-Betrag
+  - USD-Wert zum Zeitpunkt der Transaktion
+  - Anzahl gekaufte Tage
+  - **Feste Abzugsrate zum Zeitpunkt der Transaktion**
+  - **Präziser exakter Zahlungszeitpunkt**: Präziser Zeitstempel (Datum und Uhrzeit) der Zahlung für exakte Berechnung
+  - Transaktionsstatus (ausstehend/bestätigt/fehlgeschlagen)
+  - ICP Ledger-Transaktions-Hash
+  - **Transaktionstyp**: Unterscheidung zwischen regulären Aufladungen und Startguthaben mit korrekter Kennzeichnung
+- **Vollständige rollenbasierte Einladungslinks-Datenspeicherung mit eindeutiger Projekt-Zuordnung**:
+  - **Eindeutige Link-ID (generiert vom Backend)**
+  - **Eindeutige Projekt-ID (zuverlässige Zuordnung zum korrekten Projekt)**
+  - **Link-Code (eindeutiger Identifikator für den Einladungslink)**
+  - **Vollständige URL des Einladungslinks** (generiert vom Backend)
+  - **Zugewiesene Rolle (Projektmitarbeiter/Beobachter)**
+  - Erstellungsdatum
+  - Status (aktiv/verwendet/deaktiviert)
+  - Verwendungsdatum (falls verwendet)
+  - Internet Identity des Nutzers, der den Link verwendet hat (falls verwendet)
+- Aufgaben mit allen Eigenschaften (Name, Typ, Dauer, Start-/Enddatum, Ressourcen, Fortschritt, parentId, predecessorId, Abhängigkeitstyp, **Puffer in Tagen**)
+- Aufgabengruppen und deren Zuordnungen
+- Meilensteine mit parentId-Zuordnung und Status (boolean: false = pendent, true = erledigt) - niemals Prozentwerte
+- Hierarchische Beziehungen zwischen Projekten, Gruppen und Aufgaben/Meilensteinen
+- **Erweiterte Abhängigkeitsbeziehungen** zwischen Aufgaben inklusive Pufferwerte
+
+## Backend-Operationen
+- **Benutzerprofil-Verwaltung**:
+  - Erstellen und Aktualisieren von Benutzerprofilen mit optionalem Profilnamen und Spracheinstellung
+  - Abrufen von Benutzerprofil-Informationen (Profilname, Spracheinstellung, Zeitguthaben) basierend auf Internet Identity
+  - **Erweiterte Benutzer-Lookup-Funktion**: Abrufen von Profilnamen für Listen von Internet Identity-Adressen zur Anzeige in Mitarbeiter-Listen
+  - **Zeitguthaben-Verwaltung**: Speicherung und Abrufen des aktuellen Zeitguthabens für jeden Benutzer mit fester Abzugsrate
+  - **Erweiterte Zeitguthaben-Aufladungshistorie-Verwaltung mit Benutzernamen und garantierter Startguthaben-Sichtbarkeit**: 
+    - Speicherung und Abrufen der Aufladungshistorie für jeden Benutzer inklusive des Namens des Benutzers, der die Einzahlung vorgenommen hat
+    - **Garantierte Startguthaben-Speicherung**: Das Startguthaben von 1 Tag wird immer als separater Eintrag in der Aufladungshistorie gespeichert mit korrekter Kennzeichnung
+    - **Korrekte Datum/Uhrzeit-Verwaltung**: Jeder Eintrag wird mit dem korrekten Datum und der Uhrzeit der Transaktion oder Gewährung gespeichert
+  - **Startguthaben-Verwaltung**: Automatische Gewährung von 1 Tag Zeitguthaben für neue Benutzer bei der ersten Anmeldung/Registrierung
+  - **Startguthaben-Status-Tracking**: Verfolgung, ob ein Benutzer bereits das einmalige Startguthaben erhalten hat
+  - **Präzise Aufladezeitpunkt-Verwaltung**: Speicherung und Abrufen des exakten Zeitstempels der letzten Aufladung für exakte Berechnung
+- **Präzise zeitbasierte Zeitguthaben-Enddatum-Berechnung**:
+  - **Exakte Enddatum-Berechnung basierend auf Zahlungszeitpunkt**: Das Backend berechnet das exakte Enddatum und die End-Uhrzeit des aktuellen Zeitguthabens präzise basierend auf dem festen täglichen Abzug
+  - **Exakte 24-Stunden-Zyklen-Berechnung**: Die Berechnung erfolgt in exakten 24-Stunden-Zyklen ab dem Zahlungszeitpunkt
+  - **Präzise Zeitpunkt-basierte Logik**: Verwendung des exakten Zeitstempels der letzten Aufladung als Basis für alle Berechnungen
+  - **Feste Abzugsraten-Berechnung**: Berücksichtigung der festen täglichen Abzugsrate unabhängig von der Anzahl der Projekte
+  - **Echtzeit-Enddatum-Updates**: Automatische Neuberechnung des Enddatums bei jeder Änderung des Zeitguthabens
+  - **Präzise Zeitberechnung**: Berücksichtigung der exakten Uhrzeit für die genaue Berechnung der End-Uhrzeit
+  - **Zeitzonen-unabhängige Berechnung**: Die Berechnung erfolgt in UTC oder einer einheitlichen Zeitzone, um Konsistenz zu gewährleisten
+- **Zeitguthaben-Benachrichtigungssystem**:
+  - **Niedrigstand-Überwachung**: Automatische Überwachung des Zeitguthabens aller Benutzer
+  - **Warnung bei niedrigem Guthaben**: Erkennung wenn das Zeitguthaben auf 7 Tage oder weniger fällt
+  - **Benachrichtigungs-Status-Tracking**: Verfolgung welche Benutzer bereits über niedrige Guthaben informiert wurden
+- **App-Versionsinformationen-Verwaltung**:
+  - Speicherung der aktuellen Versionsnummer und des Auslieferungsdatums
+  - Abrufen der App-Versionsinformationen für die UI-Anzeige
+  - Automatische Aktualisierung der Versionsinformationen bei Deployments
+- **Vollständige Übersetzungsvalidierungs-Backend-System für alle Anwendungsbereiche**:
+  - **Automatische Platzhalter-Erkennung**: Backend-Funktion zur Erkennung von unübersetzten Platzhaltern in allen UI-Komponenten, Systemmeldungen, Benachrichtigungen, Modalen, Masken, Tabellen, Gantt-Ansicht, Dashboard, Admin-Bereich, Zahlungs- und Zeitguthabenfunktionen
+  - **Build-Zeit-Übersetzungsvalidierung**: Automatische Überprüfung aller UI-Texte auf vollständige Übersetzungen während des Build-Prozesses
+  - **Übersetzungsschlüssel-Mapping**: Verwaltung des Mappings von Übersetzungsschlüsseln zu vollständigen Übersetzungen in allen unterstützten Sprachen
+  - **Platzhalter-Ersetzung**: Automatische Ersetzung von erkannten Platzhaltern durch korrekte lokalisierte Texte
+  - **Übersetzungsvalidierungs-API**: Endpoints zur Validierung und Korrektur von Übersetzungen
+  - **Vollständige Anwendungsbereich-Übersetzungsvalidierung**: Backend-Validierung aller Bereiche der Anwendung einschließlich Systemmeldungen, UI-Elemente, Benachrichtigungen, Modale, Masken, Tabellen, Gantt-Ansicht, Dashboard, Admin-Bereich, Zahlungs- und Zeitguthabenfunktionen
+  - **Vollständige Prüfung und Aktualisierung der Übersetzungsdateien**: Backend-System zur systematischen Überprüfung und Ergänzung aller Übersetzungsdateien und deren Einbindung
+  - **Lückenlose Übersetzungsvalidierung**: Backend-Validierung, dass jeder Übersetzungsschlüssel durch vollständige, natürliche Übersetzungen in Deutsch, Englisch und Französisch ersetzt wird
+  - **Vollständige Registrierungs-, Willkommens- und Niedrigstand-Übersetzungsvalidierung**: Spezielle Backend-Validierung aller Übersetzungen für Registrierung, Begrüßung und Niedrigstand-Benachrichtigungen in allen unterstützten Sprachen
+  - **Build-Zeit-Übersetzungsvalidierungs-Engine**: Automatisierte Backend-Engine zur Validierung aller Übersetzungen während des Build-Prozesses mit Fehlererkennung und -behebung
+  - **Umfassende Übersetzungsaudit-Backend-System**: Backend-System zur systematischen Identifikation, Katalogisierung und Behebung aller fehlenden Übersetzungsschlüssel in allen unterstützten Sprachen
+  - **Übersetzungsaudit-Bericht-Generierung**: Backend-Funktion zur Generierung detaillierter Berichte über alle identifizierten fehlenden Übersetzungen und deren Status
+  - **Strukturierte Backend-Übersetzungsarchitektur für nachhaltige Mehrsprachigkeit**: Erweiterte Backend-Architektur zur systematischen Verwaltung und Validierung aller Übersetzungsschlüssel mit besonderem Fokus auf dynamische Inhalte und zeitbezogene UI-Elemente
+  - **Vollständige Admin-Bereich-Übersetzungsvalidierung**: Spezielle Backend-Validierung aller Admin-Beschreibungstexte, Konfigurationsfelder und Hilfetexte in allen unterstützten Sprachen, einschließlich "admin.paymentConfigDescription" und "admin.recipientWalletDescription"
+- **Exakte ICP-Zeitguthaben-System-Backend-Integration**:
+  - **Feste ICP-Betragsberechnung für Zeitguthaben**: Automatische Berechnung des ICP-Betrags basierend auf der gewünschten Anzahl Tage multipliziert mit dem admin-konfigurierbaren festen Tagessatz
+  - **ICP-zu-USD-Wechselkurs-Service**: Bereitstellung aktueller ICP-zu-USD-Wechselkurse für die Zeitguthaben-Kaufmaske
+  - **Feste USD-Wertberechnung**: Berechnung des USD-Werts des ICP-Betrags basierend auf aktuellen Wechselkursen und dem festen Tagessatz
+  - **ICP Ledger-Integration**: Sichere Kommunikation mit dem ICP Ledger für Zeitguthaben-Aufladungen
+  - **Zahlungsvalidierung**: Validierung eingehender ICP-Zahlungen über das ICP Ledger
+  - **Erweiterte Transaktions-Tracking mit Benutzernamen und garantierter Startguthaben-Verfolgung**: 
+    - Verfolgung und Speicherung aller Zeitguthaben-Aufladungstransaktionen inklusive USD-Wert, fester Abzugsrate, Benutzername des Zahlers und exaktem Zahlungszeitpunkt
+    - **Garantierte Startguthaben-Transaktions-Speicherung**: Das Startguthaben wird als separate Transaktion mit korrekter Kennzeichnung gespeichert
+  - **Exakte Zeitguthaben-Aktualisierung**: Automatische Aktualisierung des Zeitguthabens nach erfolgreicher Zahlung mit exakter Berechnung
+  - **Doppelzahlungs-Schutz**: Verhinderung von doppelten Zahlungen für dieselbe Aufladung
+  - **Zahlungsbestätigung**: Bestätigung erfolgreicher Zeitguthaben-Aufladungen an das Frontend
+  - **Zeitguthaben-Verbrauchslogik**: Verwaltung des Zeitguthaben-Verbrauchs mit fester täglicher Rate
+  - **Feste Abzugsraten-Berechnung**: Berechnung der täglichen Abzugsrate basierend auf dem admin-konfigurierbaren festen Tagessatz
+  - **Präzises Zahlungszeitpunkt-Tracking**: Speicherung des exakten Zeitstempels jeder Zahlung für exakte Berechnung
+- **Robuste Backend-Actor-Initialisierung und Verbindungsmanagement**:
+  - Zuverlässige Initialisierung des Backend-Actors beim Frontend-Start
+  - Graceful Handling von Backend-Verbindungsfehlern mit aussagekräftigen Fehlermeldungen
+  - Actor-Verfügbarkeitsprüfung vor kritischen Operationen
+  - Automatische Wiederherstellung der Backend-Verbindung nach Authentifizierung
+  - Sicherstellung, dass alle Backend-Funktionen nach erfolgreichem Login vollständig verfügbar sind
+- CRUD-Operationen für Projekte (inklusive aller neuen Felder), Aufgaben, Aufgabengruppen und Meilensteine
+- **Erweiterte rollenbasierte Zugriffskontrolle**: Alle Operationen prüfen, ob der Benutzer Projektbesitzer, Mitarbeiter oder Beobachter ist und entsprechende Berechtigungen hat
+- **Erweiterte rollenbasierte Projektmitarbeiter-Verwaltung**:
+  - Hinzufügen von Mitarbeitern und Beobachtern zu Projekten
+  - Entfernen von Mitarbeitern und Beobachtern aus Projekten
+  - **Erweiterte Mitarbeiter-Abfrage**: Abrufen aller Mitarbeiter und Beobachter eines Projekts inklusive deren Profilnamen und Rollen
+- **Vollständige rollenbasierte Einladungslink-Backend-Integration mit eindeutiger Projekt-Zuordnung**:
+  - **Generierung echter rollenspezifischer Einladungslinks mit eindeutiger Projekt-ID**: Backend-Funktion zur Erstellung eindeutiger, funktionsfähiger Einladungslinks für beide Rollen mit vollständiger URL und zuverlässiger Projekt-Zuordnung
+  - **Erweiterte Autorisierung für Einladungslink-Generierung**: Sowohl Projektbesitzer als auch Admins sind berechtigt, Einladungslinks für ihre Projekte zu generieren
+  - **Link-Generierung-API**: Endpoints zum Erstellen neuer Mitarbeiter- und Beobachter-Einladungslinks, die den vollständigen Link mit eindeutiger Projekt-ID und Rollenzuweisung zurückgeben
+  - **Speicherung mit Projekt-ID und Rolle**: Jeder Einladungslink wird mit eindeutiger Projekt-ID, Link-Code, zugewiesener Rolle, Erstellungsdatum und Status im Backend gespeichert
+  - Abrufen aller Einladungslinks eines Projekts mit Status-Informationen und Rollenanzeige
+  - Deaktivieren oder Löschen von Einladungslinks beider Typen
+  - **Validierung und Verarbeitung von Einladungslinks mit korrekter Projekt- und Rollenzuordnung**: Backend-Logik zur Verarbeitung eingehender Einladungslinks und zuverlässiger Identifikation des zugehörigen Projekts und der zugewiesenen Rolle
+  - **Automatisches Hinzufügen von Nutzern zum korrekten Projekt mit korrekter Rolle**: Bei erfolgreicher Link-Verwendung wird der Nutzer automatisch mit der richtigen Rolle zum richtigen Projekt hinzugefügt
+  - Markierung von Einladungslinks als "verwendet" nach erfolgreichem Beitritt
+  - **Eindeutige Link-ID-Generierung**: Jeder Einladungslink erhält eine eindeutige ID vom Backend
+- **Erweiterte rollenbasierte Projektabfrage**: Abrufen aller Projekte, bei denen der Benutzer Besitzer, Mitarbeiter oder Beobachter ist
+- Abrufen aller verfügbaren Gruppen eines Projekts für Dropdown-Listen
+- **Erweiterte Berechnung des kritischen Pfads** basierend auf Aufgabenabhängigkeiten, -dauern und Pufferwerten
+- **Automatische Datums-Neuberechnung** bei Änderung von Abhängigkeiten oder Pufferwerten:
+  - Ende-Start mit Puffer: Startdatum der abhängigen Aufgabe = Enddatum der Vorgängeraufgabe + Puffer + 1 Tag
+  - Start-Start mit Puffer: Startdatum der abhängigen Aufgabe = Startdatum der Vorgängeraufgabe + Puffer
+  - Ende-Ende mit Puffer: Enddatum der abhängigen Aufgabe = Enddatum der Vorgängeraufgabe + Puffer
+- Automatische Berechnung des Gruppenfortschritts basierend auf:
+  - Direkten Unteraufgaben (Fortschritt 0-100%)
+  - Direkten Meilensteinen (0% für pendent, 100% für erledigt) - niemals Prozentwerte für Meilensteine selbst
+- **Automatische Gruppenaktualisierung**: Bei jeder Änderung an Aufgaben oder Meilensteinen werden die betroffenen Gruppen automatisch neu berechnet:
+  - Start- und Enddatum der Gruppe basierend auf den Unteraufgaben und Meilensteinen
+  - Dauer der Gruppe als Anzahl der Tage zwischen frühestem Start- und spätestem Enddatum
+  - Fortschritt der Gruppe basierend auf den Unteraufgaben und Meilensteinen
+- Korrekte Berechnung der Dauer für Aufgabengruppen als Anzahl der Tage zwischen frühestem Startdatum und spätestem Enddatum
+- Korrekte Berechnung von Enddatum bei Aufgaben wenn Startdatum und Dauer vorhanden sind
+- Korrekte Berechnung von Dauer bei Aufgaben wenn Start- und Enddatum vorhanden sind
+- Validierung von Datums- und Dauerlogik
+- Validierung der Projekt-Datumseingaben (Enddatum nach Startdatum)
+- Validierung von Budget-Werten (positive Zahlen)
+- Validierung des Fortschrittswerts (0-100% für Aufgaben)
+- Validierung des Meilenstein-Status (boolean) - niemals Prozentwerte für Meilensteine
+- **Validierung der Pufferwerte** (0 oder positive Ganzzahl)
+- Validierung der parentId-Zuordnungen (nur Aufgaben und Meilensteine können Gruppen zugeordnet werden)
+- Validierung der Abhängigkeitsbeziehungen (Vermeidung von Zyklen)
+- **Validierung der Mitarbeiter-Internet-Identity-Adressen**
+- **Vollständige Validierung der rollenbasierten Einladungslinks mit Projekt-Zuordnung**
+- **Exakte ICP-Zeitguthaben-Validierung**: Validierung aller ICP-Zeitguthaben-Parameter mit exakter fester Kostenberechnung und präziser Berechnung
+- **Erweiterte rollenbasierte Zugriffskontrolle für alle Operationen**: Sicherstellung, dass nur Projektbesitzer und Mitarbeiter auf Schreiboperationen zugreifen können, während Beobachter nur Leserechte haben
+- Sofortige Aktualisierung bei Änderungen aus der Tabellenschnittstelle
+- Neuberechnung und Rückgabe der aktualisierten Gruppendaten bei Aufgaben-/Meilensteinänderungen
+- **Kaskadierte Neuberechnung** aller betroffenen abhängigen Aufgaben bei Änderung von Abhängigkeiten oder Pufferwerten
+- Berechnung der Projektstatistiken:
+  - Anzahl Aufgaben, Aufgabengruppen und Meilensteine
+  - Anzahl abgeschlossener Aufgaben (100% Fortschritt)
+  - Anzahl erledigter Meilensteine (Status "erledigt")
+  - Gesamtanzahl aller Einträge
+- **Erweiterte Dashboard-KPI-Berechnungen**:
+  - Anzahl offener Aufgaben (weniger als 100% Fortschritt)
+  - Anzahl offener Meilensteine (Status "pendent")
+  - Gesamtprojektfortschritt in Prozent (gewichteter Durchschnitt aller Aufgaben und Meilensteine)
+  - Zusätzliche KPI-Metriken für Dashboard-Anzeige
+  - **Exakte Zeitguthaben-Gültigkeits-Berechnung**: Exakte Berechnung des Zeitstempels, bis zu dem das Zeitguthaben gültig ist, basierend auf der präzisen festen Abzugslogik
+
+## Benutzeroberfläche
+- **Vollständige mehrsprachige Benutzeroberfläche** mit dynamischer Übersetzung aller UI-Elemente in Echtzeit
+- **Sichtbare Sprachauswahl-Dropdown auf der Startseite (LoginScreen)**: Ein gut sichtbares Dropdown-Menü zur Sprachauswahl wird prominent auf der Startseite vor der Anmeldung angezeigt, standardmäßig auf Deutsch eingestellt
+- **Vollständige dynamische Sprachumschaltung für alle Komponenten**: Alle Texte der gesamten App werden sofort dynamisch in der gewählten Sprache angezeigt, sobald eine neue Sprache aus dem Dropdown ausgewählt wird
+- **Automatische Übersetzungsvalidierung in der Benutzeroberfläche**: Die UI implementiert automatische Validierungsschritte, die sicherstellen, dass keine Übersetzungsplatzhalter oder unvollständigen Übersetzungen dem Benutzer angezeigt werden
+- **Garantierte Platzhalter-freie Anzeige in allen Sprachen**: Sicherstellung, dass dem Benutzer niemals technische Platzhalter wie "login.button", "common.projectCreated", "table.title", "homepage.newFeatures.title", "homepage.newFeatures.subtitle", "gantt.title", "gantt.description", "gantt.weeks", "homepage.coreFeatures.title", "homepage.coreFeatures.subtitle", "homepage.coreFeatures.performance.title", "homepage.coreFeatures.performance.description", "admin.paymentConfigDescription", "admin.recipientWalletDescription" oder ähnliche in irgendeiner Sprache angezeigt werden
+- **Konsistente Übersetzung aller UI-Komponenten**: Jede Komponente der Anwendung reagiert sofort auf Sprachänderungen und zeigt alle Texte in der gewählten Sprache an
+- **Lückenlose Übersetzungsabdeckung**: Sämtliche Übersetzungsschlüssel werden durch vollständige Übersetzungen in allen unterstützten Sprachen ersetzt
+- **Vollständige Übersetzungsabdeckung für alle Anwendungsbereiche**: Alle Bereiche der Anwendung einschließlich Systemmeldungen, UI-Elemente, Benachrichtigungen, Modale, Masken, Tabellen, Gantt-Ansicht, Dashboard, Admin-Bereich, Zahlungs- und Zeitguthabenfunktionen werden vollständig übersetzt und validiert
+- **Vollständige Mehrsprachigkeit für Zeitguthaben-UI-Elemente**: Alle UI-Elemente, Benachrichtigungen und Berechnungen im Zusammenhang mit Zeitguthaben, Abzügen und Enddatum werden vollständig in alle unterstützten Sprachen übersetzt
+- **Vollständige Übersetzung aller Registrierungs-, Willkommens- und Niedrigstand-UI-Elemente**: Alle UI-Komponenten, Benachrichtigungen und Systemmeldungen im Zusammenhang mit Benutzerregistrierung, Willkommensnachrichten und Niedrigstand-Warnungen werden vollständig in alle unterstützten Sprachen übersetzt und niemals als Platzhalter angezeigt
+- **Build-Zeit-UI-Übersetzungsvalidierung**: Die Benutzeroberfläche implementiert Build-Zeit-Validierungsschritte, die alle UI-Komponenten auf unübersetzte Platzhalter überprüfen und diese automatisch durch vollständige Übersetzungen ersetzen
+- **Post-Implementation-UI-Übersetzungsverifikation**: Nach der Implementierung wird durch systematische Sprachumschaltung und Überprüfung aller Bildschirme sichergestellt, dass keine Platzhalter sichtbar sind und alle Texte kontextuell korrekt übersetzt sind
+- **Umfassende Frontend-Übersetzungsaudit-UI**: Benutzeroberfläche zur systematischen Überprüfung aller Frontend-Übersetzungsdateien und UI-Komponenten auf unübersetzte Platzhalter in allen unterstützten Sprachen
+- **Übersetzungsaudit-Dashboard**: Spezielle UI-Komponente zur Anzeige und Verwaltung aller identifizierten fehlenden Übersetzungsschlüssel mit Status-Tracking und Korrektur-Funktionalität
+- **Strukturierte Frontend-Übersetzungsarchitektur für nachhaltige Mehrsprachigkeit**: Implementierung einer robusten, wartbaren Frontend-Übersetzungsarchitektur, die sicherstellt, dass alle Übersetzungsschlüssel (Platzhalter) vollständig und nachhaltig in alle unterstützten Sprachen übersetzt werden, insbesondere für dynamische Inhalte wie "gantt.weeks" und andere zeitbezogene UI-Elemente
+- **Vollständige Admin-Bereich-UI-Übersetzungen**: Alle Admin-Beschreibungstexte, Konfigurationsfelder, Hilfetexte und UI-Elemente im Admin-Bereich werden vollständig in alle unterstützten Sprachen übersetzt und niemals als Platzhalter angezeigt, einschließlich "admin.paymentConfigDescription" und "admin.recipientWalletDescription"
+- **App-Logo Integration**: Das App-Logo "/assets/Planungstool.png.jpg" wird prominent im Kopfbereich aller Ansichten angezeigt, links neben dem App-Namen "icProject" positioniert
+- **Professionelles Startseiten-Hintergrundbild**: Ein strukturiertes Hintergrundbild in hellen Tönen wird ausschließlich auf der Startseite verwendet, das visuell ansprechend und modern ist und die Textlesbarkeit nicht beeinträchtigt
+- **Erweiterte Footer-Anzeige mit optimierter dynamischer Jahresberechnung und Entwickler-Credits**: Der Footer wird in allen Ansichten der Anwendung angezeigt und enthält:
+  - **Optimierte dynamische Jahresanzeige**: Das tatsächliche aktuelle Jahr wird zuverlässig aus dem aktuellen Datum berechnet und angezeigt
+  - **Erweiterte Entwickler-Credits**: Der Footer-Text lautet vollständig "mit caffeine.ai durch j_marques" 
+  - **App-Versionsinformationen**: Anzeige der aktuellen App-Version und des Auslieferungsdatums für alle angemeldeten Benutzer
+  - **Vollständige Internationalisierung**: Alle Footer-Inhalte werden vollständig in alle unterstützten Sprachen übersetzt und reagieren dynamisch auf Sprachänderungen
+- **Sichtbarer "Anmelden"-Button im Header**: Ein gut sichtbarer "Anmelden"-Button wird im Header der Anwendung angezeigt, wenn der Benutzer nicht authentifiziert ist
+- **Erweiterte Feature-orientierte Startseite**: Die Startseite präsentiert die wichtigsten App-Features prominent und ansprechend:
+  - **Collaboration-Feature**: Hervorhebung der Zusammenarbeit in Projekten
+  - **Mehrsprachigkeits-Feature**: Betonung der vollständigen Unterstützung für 3 Sprachen (Deutsch, Englisch, Französisch)
+  - **Blockchain-Sicherheits-Feature**: Kommunikation der Sicherheitsvorteile durch die Internet Computer (ICP) Blockchain-Technologie
+  - **Internet Identity-Feature**: Hervorhebung der sicheren, passwortlosen Authentifizierung
+  - **ICP-Zeitguthaben-System-Feature**: Hervorhebung des flexiblen ICP-Zeitguthaben-Systems
+  - **Korrekte Übersetzung aller Feature-Texte**: Alle Texte in den Feature-Kacheln und Beschreibungsbereichen werden vollständig übersetzt und angezeigt, ohne dass Übersetzungsschlüssel oder Platzhalter sichtbar werden
+  - **Garantierte platzhalterfreie Startseiten-Darstellung**: Sicherstellung, dass auf der Startseite niemals technische Platzhalter angezeigt werden
+- **Zeitguthaben-Benachrichtigungssystem**:
+  - **Vollständig übersetzte Willkommens-Benachrichtigung für neue Benutzer**: Eine vollständig in alle unterstützten Sprachen übersetzte Benachrichtigung informiert neue Benutzer über ihr kostenloses Startguthaben von 1 Tag bei der ersten Anmeldung - keine Platzhalter werden angezeigt
+  - **Vollständig übersetzte Niedrigstand-Warnung**: Automatische Anzeige einer vollständig in alle unterstützten Sprachen übersetzten Benachrichtigung wenn das Zeitguthaben auf 7 Tage oder weniger fällt - keine Platzhalter werden angezeigt
+  - **Prominente Benachrichtigungsanzeige**: Beide Benachrichtigungen werden an gut sichtbarer Stelle in der Benutzeroberfläche angezeigt
+  - **Direkter Auflade-Zugang**: Die Niedrigstand-Warnung enthält einen direkten Link zum Zeitguthaben-Auflade-Dialog
+  - **Vollständige Mehrsprachigkeit**: Alle Benachrichtigungstexte werden vollständig in die gewählte Sprache des Benutzers übersetzt
+- **ICP-Zeitguthaben-Auflade-UI**:
+  - **Zeitguthaben-Auflade-Dialog/Modal**: Benutzerfreundliche Maske zum Aufladen von Zeitguthaben mit klarem Design
+  - **Tage-Eingabefeld**: Numerisches Eingabefeld für die gewünschte Anzahl Tage
+  - **Feste Echtzeit-ICP-Betragsanzeige**: Dynamische Anzeige des berechneten ICP-Betrags basierend auf dem festen Tagessatz
+  - **Anzeige der festen Abzugsrate**: Klare Darstellung der täglichen Kosten als fester Betrag
+  - **USD-Wertanzeige**: Zusätzliche Anzeige des USD-Werts des berechneten ICP-Betrags vor der Zahlung
+  - **Feste Kostenstruktur-Anzeige**: Klare Darstellung der festen Kostenstruktur mit USD-Äquivalent
+  - **Zahlungsbestätigungsdialog**: Dialog mit allen Zahlungsdetails und fester Abzugsrate vor der Bestätigung
+  - **Zahlungsstatus-Anzeige**: Visuelle Indikatoren für den Zahlungsstatus
+  - **Vollständige Übersetzung**: Alle Zeitguthaben-Auflade-UI-Elemente werden vollständig in die gewählte Sprache übersetzt
+- **Präzise Zeitguthaben-Anzeige mit exakt berechnetem Enddatum und End-Uhrzeit**:
+  - **Dashboard-Integration**: Prominente Anzeige des aktuellen Zeitguthabens im Projekt-Dashboard mit fester Abzugsrate und exakt berechnetem Enddatum/End-Uhrzeit
+  - **Profilbereich-Integration**: Anzeige des Zeitguthabens im Benutzerprofil mit fester Abzugsrate und exakt berechnetem Enddatum/End-Uhrzeit
+  - **Header-Integration**: Optionale Anzeige des Zeitguthabens im Header für schnellen Zugriff mit exakt berechnetem Enddatum/End-Uhrzeit
+  - **Exakte Zeitpunkt-basierte Datumsberechnung**: Das Enddatum wird exakt basierend auf dem festen täglichen Abzug berechnet
+  - **Exakte 24-Stunden-Zyklen-Anzeige**: Die Anzeige berücksichtigt exakte 24-Stunden-Zyklen ab dem Zahlungszeitpunkt
+  - **Echtzeit-Updates**: Das angezeigte Guthaben und exakt berechnete Enddatum werden nach jeder Aufladung oder Nutzung automatisch aktualisiert
+  - **Auflade-Button**: Direkter Zugang zum Zeitguthaben-Auflade-Dialog von verschiedenen Stellen der Anwendung
+- **Erweiterte rollenbasierte Projektübersicht** mit Liste aller Projekte des Benutzers inklusive erweiterten Projektinformationen:
+  - Anzeige von Name, Beschreibung, Auftragsdatum, Budget mit Währung links vom Betrag, Projekt-Startdatum und Projekt-Enddatum
+  - **Rollenanzeige**: Kennzeichnung ob der Benutzer Projektbesitzer, Mitarbeiter oder Beobachter ist
+  - **Exakte Zeitguthaben-Gültigkeit**: Anzeige des exakt berechneten Zeitstempels, bis zu dem das Zeitguthaben des Benutzers gültig ist
+  - Verwendung von "CHF" (nicht "Fr.") als Bezeichnung für Schweizer Franken
+  - Bearbeiten-Button für jedes Projekt (nur für Projektbesitzer sichtbar)
+- **Vollständige rollenbasierte Einladungslink-Verarbeitung mit korrekter Projekt- und Rollenzuordnung**: Spezielle Ansicht für Nutzer, die über einen Einladungslink zur Anwendung gelangen:
+  - **Automatische Erkennung des Einladungslinks mit Projekt-ID und Rolle**: Das Frontend erkennt automatisch den Einladungslink und identifiziert das zugehörige Projekt und die zugewiesene Rolle
+  - **Anzeige der korrekten Projektinformationen und Rolle**: Vor dem Beitritt werden die Informationen des richtigen Projekts und die zugewiesene Rolle angezeigt
+  - Bestätigungsdialog für den Projektbeitritt mit Rolleninformation
+  - **Automatische Weiterleitung zum korrekten Projekt**: Nach erfolgreichem Beitritt wird der Nutzer automatisch zum richtigen Projekt mit der korrekten Rolle weitergeleitet
+- Detailansicht für einzelne Projekte mit drei Hauptansichten:
+  - **Vollständig übersetztes Projekt-Dashboard**: Visuelles KPI-Dashboard mit klarer Übersicht über wichtige Projekt-KPIs, Fortschritt und offene Aufgaben. Alle Dashboard-Texte, Labels, KPI-Beschreibungen und Diagramm-Titel werden vollständig übersetzt. **Zusätzliche Anzeige des exakt berechneten Zeitstempels, bis zu dem das Zeitguthaben gültig ist**
+  - **Vollständig übersetzte rollenbasierte editierbare Tabellenansicht** mit Sortierung nach Startdatum und Typ, bei der alle Spaltenüberschriften, Zellenwerte, Dropdown-Optionen und Buttons dynamisch übersetzt werden. Beobachter sehen alle Daten, haben aber keine Bearbeitungsmöglichkeiten
+  - **Vollständig übersetztes Gantt-Diagramm** mit hierarchischer Gruppierung und vertikaler Trennlinie zwischen Aufgabenliste und Diagrammbereich, bei dem alle Zeitskala-Elemente, Tooltips, Legende und Statusanzeigen dynamisch übersetzt werden
+- **Projektinformationen in der Projektansicht**: Anzeige der folgenden Projektinformationen ohne "Funktionen"-Abschnitt:
+  - Projektname
+  - Beschreibung
+  - Auftragsdatum
+  - Budget (mit Währung)
+  - Projekt-Laufzeit (Start- und Enddatum)
+  - **Exakte Zeitguthaben-Gültigkeit**: Anzeige des exakt berechneten Zeitstempels, bis zu dem das Zeitguthaben des Benutzers gültig ist
+  - **Erweiterte rollenbasierte Projektbesitzer und Mitarbeiter-Liste**: Anzeige des Projektbesitzers und aller Mitarbeiter und Beobachter mit Profilnamen und der jeweiligen Rolle
+  - Anzahl Aufgaben
+  - Anzahl Gruppen
+  - Anzahl Meilensteine
+  - Abgeschlossene Aufgaben
+  - Erledigte Meilensteine
+  - Gesamteinträge
+- **Standardmäßig eingeklappte Projektinformationen**: Der Projektinformationsbereich ist standardmäßig eingeklappt und kann vom Benutzer jederzeit über ein klares Steuerelement ein- und ausgeklappt werden
+- **Navigation zwischen Dashboard, Tabellen- und Gantt-Ansicht**: Klare Navigation zwischen den drei Hauptansichten des Projekts
+- Formulare zum Erstellen und Bearbeiten von Projekten mit allen neuen Feldern
+- **Erweiterte rollenbasierte Projekt-Bearbeitungsformulare** mit Mitarbeiter-Verwaltung:
+  - Eingabefeld zum Hinzufügen neuer Mitarbeiter oder Beobachter per Internet Identity
+  - Dropdown zur Auswahl der Rolle beim Hinzufügen
+  - **Erweiterte Mitarbeiter-Liste**: Liste aller aktuellen Projektmitarbeiter und Beobachter mit Anzeige des Profilnamens und der jeweiligen Rolle
+  - Entfernen-Option für jeden Mitarbeiter und Beobachter
+  - Nur für Projektbesitzer verfügbar
+- **Vollständig integrierte rollenbasierte Einladungslink-Verwaltung-UI mit eindeutiger Projekt-Zuordnung** in den Projekt-Bearbeitungsformularen:
+  - Button "Neuen Mitarbeiter-Einladungslink erstellen" für Projektbesitzer mit vollständiger Backend-Integration
+  - Button "Neuen Beobachter-Einladungslink erstellen" für Projektbesitzer mit vollständiger Backend-Integration
+  - **Sofortige Anzeige der generierten Links**: Nach dem Klick wird der echte, eindeutige Link vom Backend generiert und sofort in der UI angezeigt
+  - Übersichtsliste aller bestehenden Einladungslinks beider Typen mit Status-Anzeige und Rollenanzeige
+  - **Kopieren-Button für jeden generierten Einladungslink**: Jeder Link kann direkt aus der UI kopiert werden
+  - **Rollenanzeige**: Bei der Erstellung und in der Übersicht wird die Rolle klar angezeigt
+  - Deaktivieren/Löschen-Optionen für Einladungslinks beider Typen
+  - Anzeige von Erstellungs- und Verwendungsdatum
+  - **Vollständig übersetzte Erfolgsmeldungen für Einladungslinks**: Alle Benachrichtigungen zur erfolgreichen Erstellung von Einladungslinks werden automatisch in die gewählte Sprache übersetzt und angezeigt
+- **Erweiterte rollenbasierte Formulare** zum Erstellen und Bearbeiten von Aufgaben, Gruppen und Meilensteinen mit Gruppenzuordnung, Abhängigkeitsauswahl und Puffer-Eingabe
+- Navigation zwischen verschiedenen Projekten
+- Echtzeit-Synchronisation zwischen allen Ansichten
+- Visuelle Indikatoren für abgeschlossene Aufgaben (100% Fortschritt)
+- Status-Text ("pendent" oder "erledigt") für Meilensteine - niemals Prozentwerte
+- Automatische Anzeige des berechneten Fortschritts für Aufgabengruppen
+- **Rollenbasierte Eingabefelder**: Deaktivierte Eingabefelder für Aufgabengruppen in allen Ansichten und für Beobachter alle Bearbeitungsfelder
+- Dropdown-Auswahl für Gruppenzuordnung in Tabelle und Modals
+- **Erweiterte Dropdown-Auswahl** für Abhängigkeiten in Tabelle und Modals
+- Dropdown-Auswahl für Währung in Projekt-Formularen (EUR, USD, CHF, GBP)
+- **Helles Design ohne Theme-Umschaltung**: Die gesamte Anwendung verwendet ausschließlich ein helles, farbiges Design
+- Automatisches Neuladen aller relevanten Ansichten nach jeder Speicheroperation ohne manuelle Seitenaktualisierung
+- Automatische Berechnung und Anzeige von Enddatum bei Eingabe von Startdatum und Dauer
+- **Automatische Neuberechnung** und Anzeige von Start-/Enddaten bei Änderung von Abhängigkeiten oder Pufferwerten
+- Konsistente und korrekte Anzeige der Dauer im Format "X Tage" in allen Ansichten
+- Vollständige Entfernung aller Fortschritts-Eingabefelder für Meilensteine und Ersetzung durch Status-Toggle/Checkbox
+- Anzeige von Status-Text ("pendent" oder "erledigt") statt Prozentwerten für Meilensteine in allen Ansichten
+- Hierarchische Sortierung im Gantt-Diagramm: Gruppen als übergeordnete Einträge mit allen zugehörigen Aufgaben und Meilensteinen direkt darunter gruppiert
+- **Dashboard-Erweiterungen**: Anzeige der erweiterten Projektinformationen in der Projektübersicht und im Dashboard
+- **Rollenbasierte UI-Einschränkungen für Beobachter**: 
+  - Keine Buttons für Bearbeiten, Hinzufügen oder Löschen in allen Projektansichten
+  - Keine Zugriff auf Bearbeitungsformulare für Aufgaben, Gruppen oder Meilensteine
+  - Ausschließlich Leserechte in Tabellen- und Gantt-Ansicht
+  - Alle Eingabefelder und Dropdown-Menüs sind deaktiviert
+- Konsistente Farbdarstellung für Aufgaben, Gruppen, Meilensteine und Status in allen Ansichten, optimiert für das helle Design
+- **Korrekte Währungsdarstellung**: In der gesamten Anwendung wird die Währung nur einmal links vom Budget-Betrag angezeigt und "CHF" (nicht "Fr.") wird als Bezeichnung für Schweizer Franken verwendet
+- **Robuste Fehlerbehandlung für Backend-Verbindung**: Graceful Handling von Backend-Verbindungsfehlern mit benutzerfreundlichen Fehlermeldungen und Wiederherstellungsoptionen
+- **Erweiterte Fehlerbehandlung für ICP-Zeitguthaben-Aufladungen**: Benutzerfreundliche Fehlermeldungen bei Zahlungsproblemen mit klaren Anweisungen zur Problemlösung und fester Kostenaufschlüsselung
+- **Erweiterte Zahlungshistorie-Anzeige mit Benutzernamen und garantierter Startguthaben-Sichtbarkeit**: Die Zahlungshistorie im Benutzerprofil zeigt folgende Eigenschaften:
+  - **Benutzername-Anzeige**: Bei jeder Transaktion wird der Name des Benutzers angezeigt, der die Einzahlung vorgenommen hat (aus dem Benutzerprofil, falls verfügbar)
+  - **Garantierte Startguthaben-Sichtbarkeit**: Das Startguthaben von 1 Tag wird immer als separater, klar markierter Eintrag angezeigt mit dem Vermerk "Startguthaben" oder "Willkommensbonus"
+  - **Korrekte Datum/Uhrzeit-Anzeige**: Jeder Eintrag zeigt das korrekte Datum und die Uhrzeit der Transaktion oder Gewährung an
+  - **Vollständige Transaktionsdetails**: Anzeige aller relevanten Informationen zu jeder Aufladung

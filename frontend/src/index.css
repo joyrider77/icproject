@@ -1,0 +1,449 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        --background: 0.98 0.01 264;
+        --foreground: 0.15 0.02 264;
+        --card: 1 0 0;
+        --card-foreground: 0.15 0.02 264;
+        --popover: 1 0 0;
+        --popover-foreground: 0.15 0.02 264;
+        --primary: 0.45 0.15 264;
+        --primary-foreground: 0.98 0.01 264;
+        --secondary: 0.94 0.02 264;
+        --secondary-foreground: 0.25 0.03 264;
+        --muted: 0.94 0.02 264;
+        --muted-foreground: 0.55 0.02 264;
+        --accent: 0.91 0.03 264;
+        --accent-foreground: 0.25 0.03 264;
+        --destructive: 0.62 0.22 25;
+        --destructive-foreground: 0.98 0.01 264;
+        --border: 0.88 0.02 264;
+        --input: 0.88 0.02 264;
+        --ring: 0.45 0.15 264;
+        --chart-1: 0.55 0.18 142;
+        --chart-2: 0.65 0.16 264;
+        --chart-3: 0.72 0.19 35;
+        --chart-4: 0.48 0.21 310;
+        --chart-5: 0.58 0.17 200;
+        --sidebar: 0.98 0.01 264;
+        --sidebar-foreground: 0.15 0.02 264;
+        --sidebar-primary: 0.45 0.15 264;
+        --sidebar-primary-foreground: 0.98 0.01 264;
+        --sidebar-accent: 0.94 0.02 264;
+        --sidebar-accent-foreground: 0.25 0.03 264;
+        --sidebar-border: 0.88 0.02 264;
+        --sidebar-ring: 0.45 0.15 264;
+    }
+
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+}
+
+/* Custom scrollbar for better UX */
+.overflow-y-auto::-webkit-scrollbar,
+.overflow-x-auto::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-track,
+.overflow-x-auto::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb,
+.overflow-x-auto::-webkit-scrollbar-thumb {
+    background: oklch(var(--muted-foreground) / 0.3);
+    border-radius: 3px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb:hover,
+.overflow-x-auto::-webkit-scrollbar-thumb:hover {
+    background: oklch(var(--muted-foreground) / 0.5);
+}
+
+/* Gantt chart specific styles */
+.gantt-timeline {
+    min-width: 800px;
+}
+
+/* Gantt chart scrollable area styling */
+.gantt-scroll-area {
+    scrollbar-width: thin;
+    scrollbar-color: oklch(var(--muted-foreground) / 0.3) transparent;
+}
+
+.gantt-scroll-area::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.gantt-scroll-area::-webkit-scrollbar-track {
+    background: oklch(var(--muted) / 0.5);
+    border-radius: 4px;
+}
+
+.gantt-scroll-area::-webkit-scrollbar-thumb {
+    background: oklch(var(--muted-foreground) / 0.4);
+    border-radius: 4px;
+}
+
+.gantt-scroll-area::-webkit-scrollbar-thumb:hover {
+    background: oklch(var(--muted-foreground) / 0.6);
+}
+
+.gantt-scroll-area::-webkit-scrollbar-corner {
+    background: oklch(var(--muted) / 0.5);
+}
+
+/* Task type specific colors for consistent theming */
+.task-color {
+    @apply bg-chart-1;
+}
+
+.group-color {
+    @apply bg-chart-2;
+}
+
+.milestone-color {
+    @apply bg-chart-3;
+}
+
+.critical-path-color {
+    @apply bg-red-500;
+}
+
+/* Animation for loading states */
+@keyframes pulse-subtle {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+}
+
+.animate-pulse-subtle {
+    animation: pulse-subtle 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Hierarchical indentation for child tasks */
+.child-task-indent {
+    @apply ml-4;
+}
+
+/* Status indicators */
+.status-completed {
+    @apply text-green-600;
+}
+
+.status-pending {
+    @apply text-orange-600;
+}
+
+/* Progress bar styling */
+.progress-bar {
+    transition: width 0.3s ease-in-out;
+}
+
+/* Today line styling */
+.today-line {
+    @apply bg-red-500;
+    width: 2px;
+    z-index: 20;
+}
+
+.today-marker {
+    @apply bg-red-500 rounded-full;
+    width: 16px;
+    height: 16px;
+}
+
+/* Critical path highlighting */
+.critical-path-highlight {
+    @apply bg-red-50;
+}
+
+.critical-path-text {
+    @apply text-red-600 font-semibold;
+}
+
+/* Group arrows styling */
+.group-arrow {
+    @apply text-white;
+}
+
+/* Milestone diamond styling */
+.milestone-diamond {
+    transform: rotate(45deg);
+    @apply border border-white shadow-sm;
+}
+
+.milestone-completed {
+    @apply ring-2 ring-green-500;
+}
+
+/* Weekend column highlighting */
+.weekend-column {
+    background-color: oklch(var(--muted) / 0.3);
+}
+
+.weekend-header {
+    background-color: oklch(var(--muted) / 0.2) !important;
+}
+
+/* Table cell editing styles */
+.table-cell-editing {
+    @apply bg-muted/50;
+}
+
+/* Export button styling */
+.export-button {
+    @apply no-print;
+}
+
+/* Gantt chart precise alignment - ENHANCED */
+.gantt-header-row {
+    height: 60px; /* Fixed header height to match task rows */
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.gantt-header-cell {
+    border-right: 1px solid oklch(var(--border) / 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 4px;
+    font-size: 0.75rem;
+    text-align: center;
+    flex-shrink: 0;
+    height: 100%;
+}
+
+.gantt-task-list-row {
+    height: 60px; /* Fixed row height for perfect alignment */
+    border-bottom: 1px solid oklch(var(--border));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+
+.gantt-task-row {
+    height: 60px; /* Fixed row height for perfect alignment */
+    border-bottom: 1px solid oklch(var(--border));
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.gantt-task-bar {
+    position: absolute;
+    height: 16px;
+    border-radius: 4px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.gantt-milestone-diamond {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    transform: translateY(-50%) rotate(45deg);
+    top: 50%;
+    border: 1px solid white;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Synchronized scrolling for timeline header and content */
+.gantt-timeline-header-scroll {
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none; /* Hide scrollbar for header */
+    -ms-overflow-style: none; /* Hide scrollbar for IE */
+}
+
+.gantt-timeline-header-scroll::-webkit-scrollbar {
+    display: none; /* Hide scrollbar for Chrome/Safari */
+}
+
+.gantt-timeline-content-scroll {
+    overflow-x: auto;
+    overflow-y: hidden;
+    height: 100%;
+    scrollbar-width: thin;
+    scrollbar-color: oklch(var(--muted-foreground) / 0.3) transparent;
+}
+
+.gantt-timeline-content-scroll::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.gantt-timeline-content-scroll::-webkit-scrollbar-track {
+    background: oklch(var(--muted) / 0.5);
+    border-radius: 4px;
+}
+
+.gantt-timeline-content-scroll::-webkit-scrollbar-thumb {
+    background: oklch(var(--muted-foreground) / 0.4);
+    border-radius: 4px;
+}
+
+.gantt-timeline-content-scroll::-webkit-scrollbar-thumb:hover {
+    background: oklch(var(--muted-foreground) / 0.6);
+}
+
+/* Print styles for Gantt chart */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    body {
+        margin: 0;
+        background: white !important;
+        color: black !important;
+        font-size: 12px;
+    }
+    
+    .page-break {
+        page-break-before: always;
+    }
+    
+    /* Ensure Gantt chart prints properly */
+    .gantt-chart-container {
+        overflow: visible !important;
+        border: 1px solid #000 !important;
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+    
+    .gantt-timeline-header-scroll,
+    .gantt-timeline-content-scroll {
+        overflow: visible !important;
+        scrollbar-width: none !important;
+    }
+    
+    .gantt-timeline-header-scroll::-webkit-scrollbar,
+    .gantt-timeline-content-scroll::-webkit-scrollbar {
+        display: none !important;
+    }
+    
+    .gantt-timeline {
+        min-width: auto !important;
+    }
+    
+    /* Ensure all task bars and elements are visible */
+    .gantt-task-bar,
+    .gantt-milestone-diamond {
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+        color-adjust: exact !important;
+    }
+    
+    /* Ensure today line is visible */
+    .today-line {
+        background: #ff0000 !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+    }
+    
+    .today-marker {
+        background: #ff0000 !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+    }
+    
+    /* Ensure critical path highlighting is visible */
+    .critical-path-highlight {
+        background: #fee2e2 !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+    }
+    
+    /* Ensure weekend highlighting is visible in print */
+    .weekend-column {
+        background-color: rgba(156, 163, 175, 0.1) !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+    }
+    
+    .weekend-header {
+        background-color: rgba(156, 163, 175, 0.15) !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+    }
+    
+    /* Force colors for task types */
+    .bg-chart-1 {
+        background-color: #10b981 !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+    }
+    
+    .bg-chart-2 {
+        background-color: #3b82f6 !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+    }
+    
+    .bg-chart-3 {
+        background-color: #f59e0b !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+    }
+    
+    .bg-red-500 {
+        background-color: #ef4444 !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+    }
+    
+    /* Ensure text colors are preserved */
+    .text-red-600 {
+        color: #dc2626 !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+    }
+    
+    .text-green-600 {
+        color: #16a34a !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+    }
+    
+    .text-orange-600 {
+        color: #ea580c !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+    }
+    
+    /* Ensure borders are visible */
+    .border,
+    .border-b,
+    .border-r {
+        border-color: #000 !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+    }
+    
+    /* Page setup for landscape printing */
+    @page {
+        margin: 15mm;
+        size: A4 landscape;
+    }
+}
